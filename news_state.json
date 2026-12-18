@@ -1,271 +1,271 @@
 {
   "feeds": {
     "https://www.nature.com/nature.rss": {
-      "etag": "\"11d9acd61a195c6c546e7e0019b4f808\"",
+      "etag": "\"fc15c3df00e29df9c6c6f566eaffff03\"",
       "last_modified": null,
-      "last_checked": "2026-12-18T00:50:41.722469+06:00",
+      "last_checked": "2026-12-18T12:09:36.135281+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.science.org/rss/news_current.xml": {
       "etag": null,
-      "last_modified": "Thu, 17 Dec 2026 18:42:14 GMT",
-      "last_checked": "2026-12-18T00:50:41.872331+06:00",
+      "last_modified": "Fri, 18 Dec 2026 05:40:52 GMT",
+      "last_checked": "2026-12-18T12:09:36.302921+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.sciencenews.org/feed": {
       "etag": "W/\"27dcacf6659a37e9d075116e0f38dcc6\"",
       "last_modified": "Thu, 17 Dec 2026 16:48:37 GMT",
-      "last_checked": "2026-12-18T00:50:42.134498+06:00",
+      "last_checked": "2026-12-18T12:09:36.374074+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.newscientist.com/feed/home/": {
       "etag": "W/\"c6543d222540b99dc78e906c72b541f2\"",
       "last_modified": "Mon, 16 Nov 2026 17:13:23 GMT",
-      "last_checked": "2026-12-18T00:50:42.415710+06:00",
-      "fail_count": 58,
+      "last_checked": "2026-12-18T12:09:36.508135+06:00",
+      "fail_count": 59,
       "alerted": true
     },
     "https://www.scientificamerican.com/rss/": {
-      "last_checked": "2026-12-18T00:50:43.128326+06:00",
-      "fail_count": 326,
+      "last_checked": "2026-12-18T12:09:36.962156+06:00",
+      "fail_count": 327,
       "alerted": true
     },
     "https://www.quantamagazine.org/feed/": {
-      "etag": "\"b170346c14294356b2108b55b2667a03-gzip\"",
-      "last_modified": "Thu, 17 Dec 2026 18:13:30 GMT",
-      "last_checked": "2026-12-18T00:50:43.242482+06:00",
+      "etag": "\"ae1e1ad7935453b3b74ee683308ea2ee-gzip\"",
+      "last_modified": "Thu, 17 Dec 2026 20:31:21 GMT",
+      "last_checked": "2026-12-18T12:09:37.005184+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://phys.org/rss-feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-18T00:50:43.475349+06:00",
+      "last_checked": "2026-12-18T12:09:37.239227+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.sciencedaily.com/rss/top/science.xml": {
       "etag": null,
       "last_modified": "Thu, 17 Dec 2026 13:07:44 GMT",
-      "last_checked": "2026-12-18T00:50:43.735889+06:00",
+      "last_checked": "2026-12-18T12:09:37.416927+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.eurekalert.org/rss/news.xml": {
-      "last_checked": "2026-12-18T00:50:43.998428+06:00",
-      "fail_count": 326,
+      "last_checked": "2026-12-18T12:09:37.659906+06:00",
+      "fail_count": 327,
       "alerted": true
     },
     "https://www.livescience.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-18T00:50:44.149524+06:00",
+      "last_checked": "2026-12-18T12:09:37.774420+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.sciencealert.com/feed": {
-      "etag": "W/\"63b0988d6527b8cb82b7345e08cec9cd\"",
-      "last_modified": "Thu, 17 Dec 2026 14:00:00 GMT",
-      "last_checked": "2026-12-18T00:50:44.651179+06:00",
+      "etag": "W/\"f4d88b7acc604032b4d6a8917a4434ae\"",
+      "last_modified": "Fri, 18 Dec 2026 03:49:09 GMT",
+      "last_checked": "2026-12-18T12:09:38.396984+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.the-scientist.com/feed": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-18T00:50:44.776909+06:00",
+      "last_checked": "2026-12-18T12:09:38.593312+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://knowablemagazine.org/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-18T00:50:45.430679+06:00",
-      "fail_count": 0,
+      "last_checked": "2026-12-18T12:09:38.627441+06:00",
+      "fail_count": 1,
       "alerted": false
     },
     "https://cosmosmagazine.com/feed/": {
-      "last_checked": "2026-12-18T00:50:46.208982+06:00",
-      "fail_count": 326,
+      "last_checked": "2026-12-18T12:09:38.915060+06:00",
+      "fail_count": 327,
       "alerted": true
     },
     "https://theconversation.com/us/topics/science-34/articles.atom": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-18T00:50:47.027647+06:00",
+      "last_checked": "2026-12-18T12:09:39.567943+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://physicsworld.com/feed/": {
       "etag": "W/\"11da7a623167822fbd3d70c5f349a80c\"",
       "last_modified": "Thu, 17 Dec 2026 15:35:10 GMT",
-      "last_checked": "2026-12-18T00:50:47.835284+06:00",
+      "last_checked": "2026-12-18T12:09:40.024619+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://physics.aps.org/rss/recent.xml": {
-      "last_checked": "2026-12-18T00:50:48.368894+06:00",
-      "fail_count": 326,
+      "last_checked": "2026-12-18T12:09:40.094722+06:00",
+      "fail_count": 327,
       "alerted": true
     },
     "https://cen.acs.org/articles.rss": {
-      "last_checked": "2026-12-18T00:50:48.813479+06:00",
-      "fail_count": 326,
+      "last_checked": "2026-12-18T12:09:41.111818+06:00",
+      "fail_count": 327,
       "alerted": true
     },
     "https://www.chemistryworld.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-18T00:50:49.470629+06:00",
+      "last_checked": "2026-12-18T12:09:41.649635+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://eos.org/feed": {
       "etag": "\"fa101c1f55c95f15dd48f4d3121d9673\"",
       "last_modified": "Thu, 17 Dec 2026 14:20:44 GMT",
-      "last_checked": "2026-12-18T00:50:49.616952+06:00",
+      "last_checked": "2026-12-18T12:09:41.917589+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.carbonbrief.org/feed/": {
       "etag": "\"72e7187b2b5af36cf5b2bcd6f35014ed\"",
       "last_modified": "Thu, 17 Dec 2026 17:56:29 GMT",
-      "last_checked": "2026-12-18T00:50:49.907743+06:00",
+      "last_checked": "2026-12-18T12:09:42.154560+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://insideclimatenews.org/feed/": {
-      "etag": "W/\"b0d05a79873e07a4a7fa6259f55a8421\"",
-      "last_modified": "Thu, 17 Dec 2026 15:56:13 GMT",
-      "last_checked": "2026-12-18T00:50:50.183874+06:00",
+      "etag": "W/\"9a34468ff6e984f7269ae3300bd1574c\"",
+      "last_modified": "Thu, 17 Dec 2026 23:36:56 GMT",
+      "last_checked": "2026-12-18T12:09:42.389160+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.statnews.com/feed/": {
-      "etag": "W/\"678b76cca10e61314278fd5460479954\"",
-      "last_modified": "Thu, 17 Dec 2026 18:26:10 GMT",
-      "last_checked": "2026-12-18T00:50:50.305543+06:00",
+      "etag": "W/\"dbbaca72fb8b77a50c6cd35e73d95cd9\"",
+      "last_modified": "Fri, 18 Dec 2026 00:39:56 GMT",
+      "last_checked": "2026-12-18T12:09:42.451235+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.sciencefocus.com/feed": {
-      "last_checked": "2026-12-18T00:50:52.932286+06:00",
-      "fail_count": 326,
+      "last_checked": "2026-12-18T12:09:44.992826+06:00",
+      "fail_count": 327,
       "alerted": true
     },
     "https://science.nasa.gov/feed/": {
-      "etag": "W/\"bd84b619d9db657e7e2da4f1f32edd2b\"",
-      "last_modified": "Thu, 17 Dec 2026 18:37:21 GMT",
-      "last_checked": "2026-12-18T00:50:53.010212+06:00",
+      "etag": "W/\"cd701c8fc86becbbabf4d40476f1639e\"",
+      "last_modified": "Fri, 18 Dec 2026 06:05:34 GMT",
+      "last_checked": "2026-12-18T12:09:45.018967+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.esa.int/rssfeed/Our_Activities/Space_Science": {
       "etag": null,
       "last_modified": "Wed, 04 Nov 2026 15:56:06 GMT",
-      "last_checked": "2026-12-18T00:50:53.692311+06:00",
+      "last_checked": "2026-12-18T12:09:45.610074+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.eso.org/public/news/feed/": {
       "etag": "W/\"40f4193c7fcec2f2a8240ec910c646ab\"",
       "last_modified": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "last_checked": "2026-12-18T00:50:54.553778+06:00",
+      "last_checked": "2026-12-18T12:09:46.448706+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://noirlab.edu/public/news/feed/": {
       "etag": null,
       "last_modified": "Wed, 16 Dec 2026 16:00:00 GMT",
-      "last_checked": "2026-12-18T00:50:54.828058+06:00",
+      "last_checked": "2026-12-18T12:09:46.807404+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.stsci.edu/feeds/news": {
-      "last_checked": "2026-12-18T00:50:55.111786+06:00",
-      "fail_count": 326,
+      "last_checked": "2026-12-18T12:09:46.917312+06:00",
+      "fail_count": 327,
       "alerted": true
     },
     "https://hubblesite.org/resource-gallery/news": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-18T00:50:59.958538+06:00",
+      "last_checked": "2026-12-18T12:09:50.621877+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://webbtelescope.org/news/feed": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-18T00:51:00.316353+06:00",
+      "last_checked": "2026-12-18T12:09:51.156818+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://chandra.si.edu/resources/rss.xml": {
-      "last_checked": "2026-12-18T00:51:00.812938+06:00",
-      "fail_count": 326,
+      "last_checked": "2026-12-18T12:09:51.689030+06:00",
+      "fail_count": 327,
       "alerted": true
     },
     "https://www.jpl.nasa.gov/feeds/news/": {
       "etag": null,
       "last_modified": "Wed, 16 Dec 2026 19:52:25 GMT",
-      "last_checked": "2026-12-18T00:51:00.959383+06:00",
+      "last_checked": "2026-12-18T12:09:51.867808+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.space.com/feeds/all": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-18T00:51:01.213744+06:00",
+      "last_checked": "2026-12-18T12:09:51.986662+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://skyandtelescope.org/feed/": {
       "etag": "W/\"8fe7213c2d1cfb6601ab386c5ee2f4c5\"",
       "last_modified": "Mon, 31 Aug 2026 19:19:30 GMT",
-      "last_checked": "2026-12-18T00:51:01.520995+06:00",
-      "fail_count": 318,
+      "last_checked": "2026-12-18T12:09:52.365260+06:00",
+      "fail_count": 319,
       "alerted": true
     },
     "https://astronomy.com/feed": {
-      "etag": "W/\"fb2d0ab4327eed0aceab6bb043585d90\"",
-      "last_modified": "Thu, 17 Dec 2026 14:00:09 GMT",
-      "last_checked": "2026-12-18T00:51:01.762767+06:00",
+      "etag": "W/\"854745a0d93ec549b9c41009a078ecee\"",
+      "last_modified": "Fri, 18 Dec 2026 06:00:15 GMT",
+      "last_checked": "2026-12-18T12:09:52.450482+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://universetoday.com/feed/": {
-      "etag": "W/\"6b242e87-742e\"",
-      "last_modified": "Thu, 17 Dec 2026 18:48:39 GMT",
-      "last_checked": "2026-12-18T00:51:02.127875+06:00",
+      "etag": "W/\"6b24c794-767e\"",
+      "last_modified": "Fri, 18 Dec 2026 05:41:40 GMT",
+      "last_checked": "2026-12-18T12:09:52.643582+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://earthsky.org/feed/": {
-      "etag": "W/\"c208f57adc7885e42e276dc617360d1e\"",
-      "last_modified": "Thu, 17 Dec 2026 17:37:29 GMT",
-      "last_checked": "2026-12-18T00:51:02.280268+06:00",
+      "etag": "W/\"c249c01194e31ae84c72d08762ef3abb\"",
+      "last_modified": "Thu, 17 Dec 2026 19:42:50 GMT",
+      "last_checked": "2026-12-18T12:09:52.893229+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.skyatnightmagazine.com/feed": {
-      "last_checked": "2026-12-18T00:51:05.297620+06:00",
-      "fail_count": 326,
+      "last_checked": "2026-12-18T12:09:55.461215+06:00",
+      "fail_count": 327,
       "alerted": true
     },
     "https://export.arxiv.org/rss/astro-ph": {
       "etag": "fa09f36249e1f8872ae6b1dd9f7ebb9adf9cda9af70c60e322fa9915bb1ee5ff",
       "last_modified": null,
-      "last_checked": "2026-12-18T00:51:05.617759+06:00",
-      "fail_count": 6,
+      "last_checked": "2026-12-18T12:09:55.737058+06:00",
+      "fail_count": 7,
       "alerted": true
     },
     "https://pubmed.ncbi.nlm.nih.gov/rss/search/1/?term=scientific+research&format=pubmed": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-18T00:51:05.780215+06:00",
+      "last_checked": "2026-12-18T12:09:55.788869+06:00",
       "fail_count": 0,
       "alerted": false
     }
@@ -285,7 +285,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-08-29T23:22:16.223718+06:00",
-      "last_seen": "2026-12-18T00:51:02.335782+06:00"
+      "last_seen": "2026-12-18T12:09:52.992951+06:00"
     },
     "earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates": {
       "title": "Sun news: Chunk of solar stuff delayed. Maybe today",
@@ -301,7 +301,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-08-29T23:22:16.223926+06:00",
-      "last_seen": "2026-12-18T00:51:02.336079+06:00"
+      "last_seen": "2026-12-18T12:09:52.993486+06:00"
     },
     "astronomy.com/observing/full-moon-calendar-dates-times-types": {
       "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
@@ -317,7 +317,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-09-01T02:34:56.268136+06:00",
-      "last_seen": "2026-12-18T00:51:01.769001+06:00"
+      "last_seen": "2026-12-18T12:09:52.461848+06:00"
     },
     "earthsky.org/space/hera-mission-dart-asteroid-impact": {
       "title": "Hera mission shares 2 cool new pics of asteroid and its moonlet",
@@ -335,438 +335,6 @@
       "first_seen": "2026-12-12T14:34:13.502693+06:00",
       "last_seen": "2026-12-16T18:04:30.680163+06:00"
     },
-    "phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html": {
-      "title": "El Niño's heavy, wet snow can trigger dangerous avalanches—a snow scientist explains why, with safety tips for skiers",
-      "url": "https://phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
-      "canonical": "phys.org/news/2026-12-el-nio-heavy-trigger-dangerous.html",
-      "published_dt": "2026-12-13T20:00:01+06:00",
-      "published_date": "2026-12-13T20:00:01+06:00",
-      "source": "Phys.org",
-      "region": "Science",
-      "excerpt": "This snow season, El Niño's warmer weather and powerful storms are bringing lots of fresh snow for skiers, snowmobilers and snowboarders across the western U.S., but they're also amplifying the risk of avalanches.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/skiers-1.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:37.092448+06:00",
-      "last_seen": "2026-12-14T11:24:58.207873+06:00"
-    },
-    "livescience.com/health/how-albert-einstein-lost-the-biggest-fight-of-his-career-to-neils-bohr-over-the-nature-of-reality": {
-      "title": "How Albert Einstein lost the biggest fight of his career to Neils Bohr — over the nature of reality",
-      "url": "https://www.livescience.com/health/how-albert-einstein-lost-the-biggest-fight-of-his-career-to-neils-bohr-over-the-nature-of-reality",
-      "canonical": "livescience.com/health/how-albert-einstein-lost-the-biggest-fight-of-his-career-to-neils-bohr-over-the-nature-of-reality",
-      "published_dt": "2026-12-13T19:00:00+06:00",
-      "published_date": "2026-12-13T19:00:00+06:00",
-      "source": "Live Science",
-      "region": "Science",
-      "excerpt": "In \"The Man Who Broke Reality: Niels Bohr and the Making of Modern Physics,\" historian Phillip Ball recounts the fight to define the underlying nature of reality that would guide physics for a century.",
-      "image": "https://cdn.mos.cms.futurecdn.net/NpmtmWATw44f6AmJqDWrwJ-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:37.813289+06:00",
-      "last_seen": "2026-12-14T11:24:59.259329+06:00"
-    },
-    "livescience.com/space/astronomy/nasas-roman-telescope-could-find-100-000-new-planets-in-this-star-studded-image-space-photo-of-the-week": {
-      "title": "NASA's Roman telescope could find 100,000 new planets in this star-studded image",
-      "url": "https://www.livescience.com/space/astronomy/nasas-roman-telescope-could-find-100-000-new-planets-in-this-star-studded-image-space-photo-of-the-week",
-      "canonical": "livescience.com/space/astronomy/nasas-roman-telescope-could-find-100-000-new-planets-in-this-star-studded-image-space-photo-of-the-week",
-      "published_dt": "2026-12-13T18:00:00+06:00",
-      "published_date": "2026-12-13T18:00:00+06:00",
-      "source": "Live Science",
-      "region": "Science",
-      "excerpt": "NASA's Nancy Grace Roman Space Telescope is expected to find at least 100,000 transiting exoplanets in its five-year survey of the Milky Way's crowded heart.",
-      "image": "https://cdn.mos.cms.futurecdn.net/fyfzVRPhEHJfBrnhPgVCZU-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:37.813371+06:00",
-      "last_seen": "2026-12-14T11:24:59.259435+06:00"
-    },
-    "livescience.com/space/meteoroids/geminid-meteor-shower-peaks-under-moonless-skies-how-to-spot-up-to-120-shooting-stars-per-hour": {
-      "title": "Geminid meteor shower peaks under moonless skies: How to spot up to 120 shooting stars per hour",
-      "url": "https://www.livescience.com/space/meteoroids/geminid-meteor-shower-peaks-under-moonless-skies-how-to-spot-up-to-120-shooting-stars-per-hour",
-      "canonical": "livescience.com/space/meteoroids/geminid-meteor-shower-peaks-under-moonless-skies-how-to-spot-up-to-120-shooting-stars-per-hour",
-      "published_dt": "2026-12-13T17:00:00+06:00",
-      "published_date": "2026-12-13T17:00:00+06:00",
-      "source": "Live Science",
-      "region": "Science",
-      "excerpt": "The Geminids, the year's most prolific meteor shower, peaks in the early hours of Dec. 14, when up to 120 shooting stars per hour may be visible in moonless skies.",
-      "image": "https://cdn.mos.cms.futurecdn.net/ekM48xoe2pYjpsqkorZrqR-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:37.813435+06:00",
-      "last_seen": "2026-12-14T11:24:59.259524+06:00"
-    },
-    "livescience.com/physics-mathematics/what-would-it-take-to-swing-all-the-way-around-a-swing-set": {
-      "title": "What would it take to swing all the way around a swing set?",
-      "url": "https://www.livescience.com/physics-mathematics/what-would-it-take-to-swing-all-the-way-around-a-swing-set",
-      "canonical": "livescience.com/physics-mathematics/what-would-it-take-to-swing-all-the-way-around-a-swing-set",
-      "published_dt": "2026-12-13T16:00:00+06:00",
-      "published_date": "2026-12-13T16:00:00+06:00",
-      "source": "Live Science",
-      "region": "Science",
-      "excerpt": "It could be physically possible to swing completely over a swingset, but the effort may require superhuman assistance.",
-      "image": "https://cdn.mos.cms.futurecdn.net/PKTGbzY93QUiibUvycKycQ-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:37.813495+06:00",
-      "last_seen": "2026-12-14T11:24:59.259617+06:00"
-    },
-    "sciencealert.com/rocks-have-a-strange-form-of-memory-that-can-make-them-stronger": {
-      "title": "Rocks Have a Strange Form of 'Memory' That Can Make Them Stronger",
-      "url": "https://www.sciencealert.com/rocks-have-a-strange-form-of-memory-that-can-make-them-stronger",
-      "canonical": "sciencealert.com/rocks-have-a-strange-form-of-memory-that-can-make-them-stronger",
-      "published_dt": "2026-12-13T18:00:00+06:00",
-      "published_date": "2026-12-13T18:00:00+06:00",
-      "source": "ScienceAlert",
-      "region": "Science",
-      "excerpt": "Don't underestimate them. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:38.063815+06:00",
-      "last_seen": "2026-12-14T11:24:59.520326+06:00"
-    },
-    "sciencealert.com/rogue-planets-could-be-motherships-carrying-life-between-the-stars": {
-      "title": "Rogue Planets Could Be Motherships Carrying Life Between The Stars",
-      "url": "https://www.sciencealert.com/rogue-planets-could-be-motherships-carrying-life-between-the-stars",
-      "canonical": "sciencealert.com/rogue-planets-could-be-motherships-carrying-life-between-the-stars",
-      "published_dt": "2026-12-13T17:00:00+06:00",
-      "published_date": "2026-12-13T17:00:00+06:00",
-      "source": "ScienceAlert",
-      "region": "Science",
-      "excerpt": "Precious cargo. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:38.063950+06:00",
-      "last_seen": "2026-12-14T11:24:59.520489+06:00"
-    },
-    "insideclimatenews.org/news/13122026/california-factory-farms-air-pollution": {
-      "title": "Are California Factory Farms Routinely Skirting Air Pollution Laws?",
-      "url": "https://insideclimatenews.org/news/13122026/california-factory-farms-air-pollution/",
-      "canonical": "insideclimatenews.org/news/13122026/california-factory-farms-air-pollution",
-      "published_dt": "2026-12-13T16:00:00+06:00",
-      "published_date": "2026-12-13T16:00:00+06:00",
-      "source": "Inside Climate News",
-      "region": "Science",
-      "excerpt": "Feeding the Beast: Fourth in a series about factory farms in America and lax regulation of California’s powerful and heavily polluting dairy industry.  PIXLEY, Calif.—Guadalupe Lopez says she prays that her youngest son doesn’t one day suffer from chronic bronchitis like his father and brother.  But with electricity bills increasing this summer, Lopez, 32, realized […]",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:42.480966+06:00",
-      "last_seen": "2026-12-14T11:25:03.932173+06:00"
-    },
-    "statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting": {
-      "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
-      "url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
-      "canonical": "statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting",
-      "published_dt": "2026-12-13T18:00:00+06:00",
-      "published_date": "2026-12-13T18:00:00+06:00",
-      "source": "STAT",
-      "region": "Science",
-      "excerpt": "Data reported at ASH show fewer cases of severe graft vs. host disease in blood cell transplant patients who swallowed fecal microbiota capsules for a week.",
-      "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_616932565-1024x576.jpeg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:42.590344+06:00",
-      "last_seen": "2026-12-14T11:25:04.036262+06:00"
-    },
-    "space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast": {
-      "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
-      "url": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast",
-      "canonical": "space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast",
-      "published_dt": "2026-12-13T19:00:00+06:00",
-      "published_date": "2026-12-13T19:00:00+06:00",
-      "source": "Space.com",
-      "region": "Science",
-      "excerpt": "An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?",
-      "image": "https://cdn.mos.cms.futurecdn.net/q72LkVCiUEiVAPVxp859zQ-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:53.706286+06:00",
-      "last_seen": "2026-12-14T11:25:15.186192+06:00"
-    },
-    "space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby": {
-      "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
-      "url": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
-      "canonical": "space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby",
-      "published_dt": "2026-12-13T17:00:00+06:00",
-      "published_date": "2026-12-13T17:00:00+06:00",
-      "source": "Space.com",
-      "region": "Science",
-      "excerpt": "Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.",
-      "image": "https://cdn.mos.cms.futurecdn.net/xa7DiEqWQKMgcq4q6ExwRF-1920-80.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:53.706370+06:00",
-      "last_seen": "2026-12-14T11:25:15.186288+06:00"
-    },
-    "universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves": {
-      "title": "Could a Spacecraft Surf Its Own Gravitational Waves?",
-      "url": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves",
-      "canonical": "universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves",
-      "published_dt": "2026-12-13T19:23:41+06:00",
-      "published_date": "2026-12-13T19:23:41+06:00",
-      "source": "Universe Today",
-      "region": "Science",
-      "excerpt": "The foundation of rocketry is to throw stuff in one direction to push yourself in the opposite direction. That’s the case for rocket fuel, xenon, or even light itself in the case of a “photon rocket” that pushes itself by shining a laser beam as its engine. But there’s another potential method a really advanced civilization could use to push a spacecraft forward that doesn’t require carrying any propellant or reaction mass – gravitational waves. A new paper, available in preprint on arXiv from researcher Shaun David Brocus Fell of the Advanced Propulsion Laboratory at Applied Physics, a Public Benefit Company (PBC) based in New York, describes the mathematics behind a gravitational wave engine, and what it would take to build a useful one is truly incredible.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:54.277221+06:00",
-      "last_seen": "2026-12-14T11:25:15.760904+06:00"
-    },
-    "earthsky.org/todays-image/best-northern-lights-photos-2026": {
-      "title": "The BEST northern lights photos of 2026: See them here!",
-      "url": "https://earthsky.org/todays-image/best-northern-lights-photos-2026/",
-      "canonical": "earthsky.org/todays-image/best-northern-lights-photos-2026",
-      "published_dt": "2026-12-13T19:00:00+06:00",
-      "published_date": "2026-12-13T19:00:00+06:00",
-      "source": "EarthSky",
-      "region": "Science",
-      "excerpt": "Capture the Atlas has shared its northern lights photos for 2026. Don't miss these incredible photos. Really. They. Are. Amazing. The post The BEST northern lights photos of 2026: See them here! first appeared on EarthSky .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:54.607710+06:00",
-      "last_seen": "2026-12-14T11:25:16.104641+06:00"
-    },
-    "earthsky.org/space/starlink-crash-viewer-close-encounters-earth-orbit": {
-      "title": "New Starlink Crash Viewer highlights close encounters above Earth",
-      "url": "https://earthsky.org/space/starlink-crash-viewer-close-encounters-earth-orbit/",
-      "canonical": "earthsky.org/space/starlink-crash-viewer-close-encounters-earth-orbit",
-      "published_dt": "2026-12-13T18:00:00+06:00",
-      "published_date": "2026-12-13T18:00:00+06:00",
-      "source": "EarthSky",
-      "region": "Science",
-      "excerpt": "The website Spaceweather.com has created a Starlink Crash Viewer. It lets you see close encounters between satellites in low-Earth orbit. There are a lot! The post New Starlink Crash Viewer highlights close encounters above Earth first appeared on EarthSky .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:54.607960+06:00",
-      "last_seen": "2026-12-14T11:25:16.104976+06:00"
-    },
-    "earthsky.org/space/newborn-exomoons-storm-58-orion-nebula-webb-space-telescope": {
-      "title": "3 newborn exomoons orbiting a giant planet in the Orion Nebula?",
-      "url": "https://earthsky.org/space/newborn-exomoons-storm-58-orion-nebula-webb-space-telescope/",
-      "canonical": "earthsky.org/space/newborn-exomoons-storm-58-orion-nebula-webb-space-telescope",
-      "published_dt": "2026-12-13T18:00:00+06:00",
-      "published_date": "2026-12-13T18:00:00+06:00",
-      "source": "EarthSky",
-      "region": "Science",
-      "excerpt": "Astronomers have found 3 possible newborn exomoons orbiting a Jupiter-like planet in the Orion Nebula, 1,500 light-years from Earth. The post 3 newborn exomoons orbiting a giant planet in the Orion Nebula? first appeared on EarthSky .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:54.608080+06:00",
-      "last_seen": "2026-12-14T11:25:16.105132+06:00"
-    },
-    "earthsky.org/constellations/orion-the-hunter-most-recognizable": {
-      "title": "Orion the Hunter is the most recognizable constellation",
-      "url": "https://earthsky.org/constellations/orion-the-hunter-most-recognizable/",
-      "canonical": "earthsky.org/constellations/orion-the-hunter-most-recognizable",
-      "published_dt": "2026-12-13T18:00:00+06:00",
-      "published_date": "2026-12-13T18:00:00+06:00",
-      "source": "EarthSky",
-      "region": "Science",
-      "excerpt": "Orion the Hunter is one of the most recognizable constellations. Look for its distinctive belt of 3 stars in the December evening sky. The post Orion the Hunter is the most recognizable constellation first appeared on EarthSky .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-13T20:04:54.608198+06:00",
-      "last_seen": "2026-12-14T11:25:16.105299+06:00"
-    },
-    "phys.org/news/2026-12-dog-human-longevity-patterns.html": {
-      "title": "Study connects dog and human longevity patterns",
-      "url": "https://phys.org/news/2026-12-dog-human-longevity-patterns.html",
-      "canonical": "phys.org/news/2026-12-dog-human-longevity-patterns.html",
-      "published_dt": "2026-12-14T07:30:04+06:00",
-      "published_date": "2026-12-14T07:30:04+06:00",
-      "source": "Phys.org",
-      "region": "Science",
-      "excerpt": "Barking at delivery drivers, chasing squirrels and snacking on grass may test a dog owner's patience. But a new study from the Texas A&M College of Veterinary Medicine and Biomedical Sciences (VMBS) found that dogs whose owners reported these behaviors tended to live longer.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/old-person-and-old-dog.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:58.206959+06:00",
-      "last_seen": "2026-12-14T11:24:58.206967+06:00"
-    },
-    "phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html": {
-      "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
-      "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
-      "canonical": "phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html",
-      "published_dt": "2026-12-14T05:30:01+06:00",
-      "published_date": "2026-12-14T05:30:01+06:00",
-      "source": "Phys.org",
-      "region": "Science",
-      "excerpt": "The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/arctic-saw-record-gree-1.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:58.207091+06:00",
-      "last_seen": "2026-12-14T11:24:58.207094+06:00"
-    },
-    "phys.org/news/2026-12-scientists-capture-moments-electron-motion.html": {
-      "title": "Scientists capture the first moments of electron motion in liquids",
-      "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
-      "canonical": "phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
-      "published_dt": "2026-12-14T04:40:02+06:00",
-      "published_date": "2026-12-14T04:40:02+06:00",
-      "source": "Phys.org",
-      "region": "Science",
-      "excerpt": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a way to track electrons moving through water and other liquids on a timescale of just a few billionths of a billionth of a second. The breakthrough offers a new way to investigate the earliest stages of chemical and biological processes, which often begin with electrons in motion.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/scientists-capture-the.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:58.207182+06:00",
-      "last_seen": "2026-12-14T11:24:58.207184+06:00"
-    },
-    "phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html": {
-      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
-      "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
-      "canonical": "phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
-      "published_dt": "2026-12-14T04:00:04+06:00",
-      "published_date": "2026-12-14T04:00:04+06:00",
-      "source": "Phys.org",
-      "region": "Science",
-      "excerpt": "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of the Large Magellanic Cloud, or LMC—a dwarf galaxy caught in orbit around our Milky Way galaxy. Roman's LMC observation, seen for the first time Monday in a new image, showcases how the mission will unveil the dynamic universe.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/nasas-roman-captures-o.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:58.207275+06:00",
-      "last_seen": "2026-12-14T11:24:58.207277+06:00"
-    },
-    "phys.org/news/2026-12-images-nasa-roman-telescope-distant.html": {
-      "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
-      "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
-      "canonical": "phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
-      "published_dt": "2026-12-14T04:00:01+06:00",
-      "published_date": "2026-12-14T04:00:01+06:00",
-      "source": "Phys.org",
-      "region": "Science",
-      "excerpt": "Newly released images from NASA's Nancy Grace Roman Space Telescope give us the best-ever wide-angle photography of the distant universe.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/first-images-from-nasa.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:58.207364+06:00",
-      "last_seen": "2026-12-14T11:24:58.207365+06:00"
-    },
-    "phys.org/news/2026-12-slave-human-skin-paperwork-africans.html": {
-      "title": "How the slave trade turned human skin into paperwork—and how Africans defied it",
-      "url": "https://phys.org/news/2026-12-slave-human-skin-paperwork-africans.html",
-      "canonical": "phys.org/news/2026-12-slave-human-skin-paperwork-africans.html",
-      "published_dt": "2026-12-14T02:30:02+06:00",
-      "published_date": "2026-12-14T02:30:02+06:00",
-      "source": "Phys.org",
-      "region": "Science",
-      "excerpt": "In 1767, Mariana da Glória Moniz Barreto, a wealthy woman in Salvador, Brazil, invested in a slave-trading voyage to the West African coast. She requested young Africans and gave precise instructions on how to mark their bodies.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-black-and-white-vint.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:58.207445+06:00",
-      "last_seen": "2026-12-14T11:24:58.207447+06:00"
-    },
-    "phys.org/news/2026-12-climate-financial-reward.html": {
-      "title": "Climate management practices—why financial markets practically never reward them",
-      "url": "https://phys.org/news/2026-12-climate-financial-reward.html",
-      "canonical": "phys.org/news/2026-12-climate-financial-reward.html",
-      "published_dt": "2026-12-14T01:00:01+06:00",
-      "published_date": "2026-12-14T01:00:01+06:00",
-      "source": "Phys.org",
-      "region": "Science",
-      "excerpt": "Ever since the climate emergency became a reality—and even more so since the signing of the Paris Agreement in 2015—businesses have been stepping up their climate commitments: targets for reducing greenhouse gas (GHG) emissions, environmental certifications, internal carbon pricing… These initiatives aim to contribute to the global goal of mitigating global warming, but they require resources and must also be integrated into companies' financial strategies.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-palais-brongniart.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:58.207518+06:00",
-      "last_seen": "2026-12-14T11:24:58.207520+06:00"
-    },
-    "phys.org/news/2026-12-marine-threaten-coral-reefs-years.html": {
-      "title": "Marine heat waves that threaten some coral reefs can be forecast years in advance",
-      "url": "https://phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
-      "canonical": "phys.org/news/2026-12-marine-threaten-coral-reefs-years.html",
-      "published_dt": "2026-12-14T00:40:01+06:00",
-      "published_date": "2026-12-14T00:40:01+06:00",
-      "source": "Phys.org",
-      "region": "Science",
-      "excerpt": "A study published in Nature Communications by an international team of scientists from Pusan National University and the IBS Center for Climate Physics (ICCP) in South Korea shows that marine heat waves threatening coral reefs can be predicted months to years in advance.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/improved-multiyear-mar.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:58.207589+06:00",
-      "last_seen": "2026-12-14T11:24:58.207590+06:00"
-    },
-    "phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html": {
-      "title": "Why climate impact research systematically underestimates the role of chance",
-      "url": "https://phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
-      "canonical": "phys.org/news/2026-12-climate-impact-systematically-underestimates-role.html",
-      "published_dt": "2026-12-13T23:00:01+06:00",
-      "published_date": "2026-12-13T23:00:01+06:00",
-      "source": "Phys.org",
-      "region": "Science",
-      "excerpt": "How reliably can future floods, droughts and other climate impacts be assessed? Researchers at Hamburg University of Technology (TU Hamburg) show that a major source of uncertainty has so far received too little attention in climate impact research: natural fluctuations within the climate system.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/flooding-2.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:58.207658+06:00",
-      "last_seen": "2026-12-14T11:24:58.207660+06:00"
-    },
-    "phys.org/news/2026-12-center-burdens-disproportionately-fall-communities.html": {
-      "title": "Data center burdens disproportionately fall on communities of color",
-      "url": "https://phys.org/news/2026-12-center-burdens-disproportionately-fall-communities.html",
-      "canonical": "phys.org/news/2026-12-center-burdens-disproportionately-fall-communities.html",
-      "published_dt": "2026-12-13T21:30:02+06:00",
-      "published_date": "2026-12-13T21:30:02+06:00",
-      "source": "Phys.org",
-      "region": "Science",
-      "excerpt": "Data centers have received lots of attention for their impact on the environment. That includes how much water and energy they consume, the amount of pollution or greenhouse gases they generate, and the kinds of land they are using.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/data-center.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:58.207730+06:00",
-      "last_seen": "2026-12-14T11:24:58.207732+06:00"
-    },
-    "phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html": {
-      "title": "An unusual gamma-ray burst challenges the distinction between long and short bursts",
-      "url": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
-      "canonical": "phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
-      "published_dt": "2026-12-13T20:40:02+06:00",
-      "published_date": "2026-12-13T20:40:02+06:00",
-      "source": "Phys.org",
-      "region": "Science",
-      "excerpt": "Astronomers have discovered unusual properties in the gamma-ray burst GRB 261010A. Its long duration would normally suggest a collapsing massive star, but the uncovered properties hint that it may instead have come from a merger between compact objects. The paper was published in Progress in High Energy Astrophysics on Nov. 16.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-unusual-gamma-ray-b.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:58.207799+06:00",
-      "last_seen": "2026-12-14T11:24:58.207801+06:00"
-    },
     "sciencealert.com/weve-been-wrong-about-one-of-the-worlds-most-famous-dinosaurs-study-says": {
       "title": "We've Been Wrong About One of The World's Most Famous Dinosaurs, Study Says",
       "url": "https://www.sciencealert.com/weve-been-wrong-about-one-of-the-worlds-most-famous-dinosaurs-study-says",
@@ -782,54 +350,6 @@
       "status": "pending",
       "first_seen": "2026-12-14T11:24:59.519426+06:00",
       "last_seen": "2026-12-15T06:19:48.840230+06:00"
-    },
-    "sciencealert.com/grisly-forensic-study-shows-how-long-a-key-piece-of-evidence-lasts-in-homicide-investigations": {
-      "title": "Grisly Forensic Study Shows How Long a Key Piece of Evidence Lasts in Homicide Investigations",
-      "url": "https://www.sciencealert.com/grisly-forensic-study-shows-how-long-a-key-piece-of-evidence-lasts-in-homicide-investigations",
-      "canonical": "sciencealert.com/grisly-forensic-study-shows-how-long-a-key-piece-of-evidence-lasts-in-homicide-investigations",
-      "published_dt": "2026-12-14T04:00:00+06:00",
-      "published_date": "2026-12-14T04:00:00+06:00",
-      "source": "ScienceAlert",
-      "region": "Science",
-      "excerpt": "Exhibit A. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:59.519634+06:00",
-      "last_seen": "2026-12-14T11:24:59.519637+06:00"
-    },
-    "sciencealert.com/a-fungus-that-attacks-plants-could-actually-give-them-a-surprising-new-superpower": {
-      "title": "A Fungus That Attacks Plants Could Actually Give Them a Surprising New Superpower",
-      "url": "https://www.sciencealert.com/a-fungus-that-attacks-plants-could-actually-give-them-a-surprising-new-superpower",
-      "canonical": "sciencealert.com/a-fungus-that-attacks-plants-could-actually-give-them-a-surprising-new-superpower",
-      "published_dt": "2026-12-13T22:00:00+06:00",
-      "published_date": "2026-12-13T22:00:00+06:00",
-      "source": "ScienceAlert",
-      "region": "Science",
-      "excerpt": "A tempting trade-off. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:59.519809+06:00",
-      "last_seen": "2026-12-14T11:24:59.519812+06:00"
-    },
-    "sciencealert.com/scientists-have-uncovered-another-secret-to-the-tardigrades-near-indestructibility": {
-      "title": "Scientists Have Uncovered Another Secret to The Tardigrade's Near-Indestructibility",
-      "url": "https://www.sciencealert.com/scientists-have-uncovered-another-secret-to-the-tardigrades-near-indestructibility",
-      "canonical": "sciencealert.com/scientists-have-uncovered-another-secret-to-the-tardigrades-near-indestructibility",
-      "published_dt": "2026-12-13T21:00:00+06:00",
-      "published_date": "2026-12-13T21:00:00+06:00",
-      "source": "ScienceAlert",
-      "region": "Science",
-      "excerpt": "Perpetually prepared for hard times. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:24:59.519979+06:00",
-      "last_seen": "2026-12-14T11:24:59.519981+06:00"
     },
     "carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2": {
       "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
@@ -847,22 +367,6 @@
       "first_seen": "2026-12-14T11:25:03.665161+06:00",
       "last_seen": "2026-12-15T06:19:53.175320+06:00"
     },
-    "statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding": {
-      "title": "STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
-      "url": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
-      "canonical": "statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding",
-      "published_dt": "2026-12-14T04:03:48+06:00",
-      "published_date": "2026-12-14T04:03:48+06:00",
-      "source": "STAT",
-      "region": "Science",
-      "excerpt": "Highlights from a hematology meeting include data on Incyte's '989 for myelofibrosis, benefit of fecal transplants, and concerns about research funding.",
-      "image": "https://www.statnews.com/wp-content/uploads/2026/12/IMG_5634-1024x576.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:25:04.036143+06:00",
-      "last_seen": "2026-12-14T11:25:04.036147+06:00"
-    },
     "space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321": {
       "title": "SpaceX launches classified Space Force mission from California (photos)",
       "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321",
@@ -878,71 +382,6 @@
       "status": "pending",
       "first_seen": "2026-12-14T11:25:15.185906+06:00",
       "last_seen": "2026-12-15T06:20:03.428035+06:00"
-    },
-    "space.com/space-exploration/on-this-day-in-space-december-13-2026": {
-      "title": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026",
-      "canonical": "space.com/space-exploration/on-this-day-in-space-december-13-2026",
-      "published_dt": "2026-12-13T21:32:31+06:00",
-      "published_date": "2026-12-13T21:32:31+06:00",
-      "source": "Space.com",
-      "region": "Science",
-      "excerpt": "On Dec. 13, 2012, a Chinese spacecraft flew by the asteroid Toutatis. Here's why it mattered.",
-      "image": "https://cdn.mos.cms.futurecdn.net/T2J7Fbkajc97Uhyk6UBmQ-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:25:15.186012+06:00",
-      "last_seen": "2026-12-14T11:25:15.186014+06:00"
-    },
-    "space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed": {
-      "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
-      "url": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
-      "canonical": "space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed",
-      "published_dt": "2026-12-13T21:00:00+06:00",
-      "published_date": "2026-12-13T21:00:00+06:00",
-      "source": "Space.com",
-      "region": "Science",
-      "excerpt": "In designing the infrastructure over which our satellites will communicate, we have to consider what means of decryption might be available to foreign intelligence services in 20 or 30 years.",
-      "image": "https://cdn.mos.cms.futurecdn.net/chHbVvJ9zMuHYk5mVYJC5o-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:25:15.186105+06:00",
-      "last_seen": "2026-12-14T11:25:15.186107+06:00"
-    },
-    "universetoday.com/articles/a-new-framework-to-probe-short-lived-phase-of-binary-stars": {
-      "title": "A New Framework to Probe Short-Lived Phase of Binary Stars",
-      "url": "https://www.universetoday.com/articles/a-new-framework-to-probe-short-lived-phase-of-binary-stars",
-      "canonical": "universetoday.com/articles/a-new-framework-to-probe-short-lived-phase-of-binary-stars",
-      "published_dt": "2026-12-14T01:44:00+06:00",
-      "published_date": "2026-12-14T01:44:00+06:00",
-      "source": "Universe Today",
-      "region": "Science",
-      "excerpt": "Researchers used star cluster ages as an independent clock to reconstruct the evolution of post-common envelope binaries. They applied this method to a binary in the Alessi 12 star cluster. The resulting framework can be used to study common envelope evolution across larger populations of binary star systems.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-14T11:25:15.760743+06:00",
-      "last_seen": "2026-12-14T11:25:15.760747+06:00",
-      "posted_at": "2026-12-14T11:27:34.755324+06:00"
-    },
-    "theconversation.com/one-of-the-strongest-el-ninos-on-record-is-about-to-peak-what-can-science-tell-us-about-it-297818": {
-      "title": "One of the strongest El Niños on record is about to peak. What can science tell us about it? - The Conversation",
-      "url": "https://theconversation.com/one-of-the-strongest-el-ninos-on-record-is-about-to-peak-what-can-science-tell-us-about-it-297818",
-      "canonical": "theconversation.com/one-of-the-strongest-el-ninos-on-record-is-about-to-peak-what-can-science-tell-us-about-it-297818",
-      "published_dt": "2026-12-14T00:43:23+06:00",
-      "published_date": "2026-12-14T00:43:23+06:00",
-      "source": "The Conversation",
-      "region": "Science",
-      "excerpt": "One of the strongest El Niños on record is about to peak. What can science tell us about it? The Conversation",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-14T11:25:25.196876+06:00",
-      "last_seen": "2026-12-14T11:25:25.196881+06:00"
     },
     "science.org/content/article/first-all-white-adult-panda-spotted-wild": {
       "title": "First all-white adult panda spotted in wild",
@@ -10433,7 +9872,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T12:51:08.125697+06:00",
-      "last_seen": "2026-12-18T00:51:01.386892+06:00"
+      "last_seen": "2026-12-18T12:09:52.287700+06:00"
     },
     "space.com/entertainment/space-movies-shows/star-trek-head-alex-kurtzman-to-depart-as-skydance-eyes-hbo-to-develop-new-prestige-trek-series": {
       "title": "'Star Trek' head Alex Kurtzman to depart, as Skydance eyes HBO to develop new prestige Trek series",
@@ -10854,7 +10293,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:57:13.820667+06:00",
-      "last_seen": "2026-12-18T00:50:44.347585+06:00"
+      "last_seen": "2026-12-18T12:09:38.111974+06:00"
     },
     "livescience.com/animals/ancient-cave-bear-graveyard-uncovered-in-the-alps-could-reveal-lost-ice-age-ecosystem": {
       "title": "Ancient cave bear graveyard uncovered in the Alps could reveal lost ice-age ecosystem",
@@ -10870,7 +10309,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:57:13.820750+06:00",
-      "last_seen": "2026-12-18T00:50:44.347649+06:00"
+      "last_seen": "2026-12-18T12:09:38.112093+06:00"
     },
     "sciencealert.com/simply-touching-grass-for-5-minutes-has-a-surprisingly-powerful-effect-on-your-body-study-finds": {
       "title": "Simply Touching Grass For 5 Minutes Has a Surprisingly Powerful Effect on Your Body, Study Finds",
@@ -10886,7 +10325,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:57:14.078311+06:00",
-      "last_seen": "2026-12-18T00:50:44.656490+06:00"
+      "last_seen": "2026-12-18T12:09:38.406544+06:00"
     },
     "sciencealert.com/our-bodies-may-slowly-digest-themselves-as-we-age-rat-study-suggests": {
       "title": "Our Bodies May Slowly Digest Themselves as We Age, Rat Study Suggests",
@@ -10902,7 +10341,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:57:14.078499+06:00",
-      "last_seen": "2026-12-18T00:50:44.656650+06:00"
+      "last_seen": "2026-12-18T12:09:38.406800+06:00"
     },
     "sciencealert.com/one-diabetes-drug-seems-to-also-protect-against-heart-attack-and-stroke-heres-why": {
       "title": "One Diabetes Drug Seems to Also Protect Against Heart Attack And Stroke. Here's Why.",
@@ -10918,7 +10357,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:57:14.078688+06:00",
-      "last_seen": "2026-12-18T00:50:44.656814+06:00"
+      "last_seen": "2026-12-18T12:09:38.407050+06:00"
     },
     "physicsworld.com/a/quantum-firms-urge-rapid-adoption-of-quantum-communication-protocols-amid-ai-advances": {
       "title": "Quantum firms urge rapid adoption of quantum communication protocols amid AI advances",
@@ -10998,7 +10437,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:57:18.828184+06:00",
-      "last_seen": "2026-12-18T00:50:50.191608+06:00"
+      "last_seen": "2026-12-18T12:09:42.403701+06:00"
     },
     "statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital": {
       "title": "When is Tamiflu actually effective? New research puts antiviral to test",
@@ -11048,7 +10487,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:57:18.894997+06:00",
-      "last_seen": "2026-12-18T00:50:50.324854+06:00"
+      "last_seen": "2026-12-18T12:09:42.480707+06:00"
     },
     "statnews.com/2026/12/17/how-health-insurers-squeeze-employers": {
       "title": "How health insurers built a system that ensures they come out ahead",
@@ -11064,7 +10503,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:57:18.895070+06:00",
-      "last_seen": "2026-12-18T00:50:50.324928+06:00"
+      "last_seen": "2026-12-18T12:09:42.480826+06:00"
     },
     "statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis": {
       "title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
@@ -11080,7 +10519,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:57:18.895155+06:00",
-      "last_seen": "2026-12-18T00:50:50.325004+06:00"
+      "last_seen": "2026-12-18T12:09:42.480946+06:00"
     },
     "statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up": {
       "title": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
@@ -11096,7 +10535,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:57:18.895231+06:00",
-      "last_seen": "2026-12-18T00:50:50.325078+06:00"
+      "last_seen": "2026-12-18T12:09:42.481064+06:00"
     },
     "statnews.com/pharmalot/2026/12/17/uk-proceeds-with-registry-for-drug-and-device-makers-report-payments-doctors": {
       "title": "STAT+: U.K. proceeds with registry for drug and device makers to report payments made to doctors",
@@ -11112,7 +10551,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:57:18.895305+06:00",
-      "last_seen": "2026-12-18T00:50:50.325156+06:00"
+      "last_seen": "2026-12-18T12:09:42.481184+06:00"
     },
     "space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss": {
       "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
@@ -11128,7 +10567,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:58:28.842697+06:00",
-      "last_seen": "2026-12-18T00:51:01.386683+06:00"
+      "last_seen": "2026-12-18T12:09:52.287264+06:00"
     },
     "space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal": {
       "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
@@ -11144,7 +10583,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:58:28.842803+06:00",
-      "last_seen": "2026-12-18T00:51:01.386759+06:00"
+      "last_seen": "2026-12-18T12:09:52.287430+06:00"
     },
     "space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star": {
       "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
@@ -11160,7 +10599,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:58:28.842888+06:00",
-      "last_seen": "2026-12-18T00:51:01.386827+06:00"
+      "last_seen": "2026-12-18T12:09:52.287574+06:00"
     },
     "astronomy.com/observing/the-sky-today-thursday-december-17-2026": {
       "title": "The Sky Today on Thursday, December 17: The Charioteer’s brightest cluster",
@@ -11176,7 +10615,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:58:29.058887+06:00",
-      "last_seen": "2026-12-18T00:51:01.769388+06:00"
+      "last_seen": "2026-12-18T12:09:52.462540+06:00"
     },
     "earthsky.org/space/young-worlds-substellar-objects-exoplanets-exomoons-webb-survey-orion-nebula": {
       "title": "Young worlds and possible moons revealed in Webb’s Orion Nebula survey",
@@ -11209,7 +10648,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:58:29.450371+06:00",
-      "last_seen": "2026-12-18T00:51:02.335623+06:00"
+      "last_seen": "2026-12-18T12:09:52.992674+06:00"
     },
     "earthsky.org/space/watching-solstices-and-equinoxes-from-space": {
       "title": "Solstices and equinoxes seen from space",
@@ -11225,7 +10664,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-17T19:58:29.450731+06:00",
-      "last_seen": "2026-12-18T00:51:02.335934+06:00"
+      "last_seen": "2026-12-18T12:09:52.993208+06:00"
     },
     "nature.com/articles/s41586-026-11536-x": {
       "title": "Descriptor-guided coordination engineering for perovskite–CIGS tandems",
@@ -11799,9 +11238,10 @@
       "image": "https://cdn.mos.cms.futurecdn.net/LnQwKGuqBAqMfw9mJkfU7g-1920-80.jpg",
       "discovery": "rss",
       "date_estimated": false,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-18T00:50:44.347207+06:00",
-      "last_seen": "2026-12-18T00:50:44.347211+06:00"
+      "last_seen": "2026-12-18T12:09:38.111335+06:00",
+      "posted_at": "2026-12-18T12:13:13.143232+06:00"
     },
     "livescience.com/technology/weve-cracked-the-physics-of-flying-cars-so-why-havent-they-taken-off": {
       "title": "We've cracked the physics of flying cars — so why haven't they taken off?",
@@ -11817,7 +11257,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-18T00:50:44.347311+06:00",
-      "last_seen": "2026-12-18T00:50:44.347313+06:00"
+      "last_seen": "2026-12-18T12:09:38.111500+06:00"
     },
     "livescience.com/physics-mathematics/what-if-the-fundamental-constants-of-the-universe-arent-constant-nuclear-clocks-could-detect-tiny-changes-set-to-unravel-reality": {
       "title": "What if the fundamental constants of the universe aren't constant? Nuclear clocks could detect tiny changes set to unravel reality.",
@@ -11833,7 +11273,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-18T00:50:44.347386+06:00",
-      "last_seen": "2026-12-18T00:50:44.347388+06:00"
+      "last_seen": "2026-12-18T12:09:38.111625+06:00"
     },
     "livescience.com/health/heart-circulation/new-robotic-heart-can-mimics-one-of-the-most-common-and-least-understood-forms-of-heart-failure": {
       "title": "New robotic heart can mimics one of the most common and least understood forms of heart failure",
@@ -11866,7 +11306,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-18T00:50:44.656309+06:00",
-      "last_seen": "2026-12-18T00:50:44.656312+06:00"
+      "last_seen": "2026-12-18T12:09:38.406263+06:00"
     },
     "knowablemagazine.org/content/article/technology/2026/dna-in-air-could-help-solve-crimes": {
       "title": "Could environmental DNA — in air, in dust — help identify those who were at crime scenes?",
@@ -11962,7 +11402,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-18T00:50:50.191511+06:00",
-      "last_seen": "2026-12-18T00:50:50.191514+06:00"
+      "last_seen": "2026-12-18T12:09:42.403562+06:00"
     },
     "statnews.com/2026/12/17/kennedy-gives-hhs-workers-extra-days-off-holidays": {
       "title": "STAT+: Kennedy gives health department employees extra days off for the holidays",
@@ -11978,7 +11418,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-18T00:50:50.324124+06:00",
-      "last_seen": "2026-12-18T00:50:50.324127+06:00"
+      "last_seen": "2026-12-18T12:09:42.479653+06:00"
     },
     "statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package": {
       "title": "STAT+: CDC backs vaccines in measles fight",
@@ -11994,7 +11434,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-18T00:50:50.324221+06:00",
-      "last_seen": "2026-12-18T00:50:50.324223+06:00"
+      "last_seen": "2026-12-18T12:09:42.479777+06:00"
     },
     "statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules": {
       "title": "STAT+: GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules",
@@ -12010,7 +11450,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-18T00:50:50.324329+06:00",
-      "last_seen": "2026-12-18T00:50:50.324331+06:00"
+      "last_seen": "2026-12-18T12:09:42.479903+06:00"
     },
     "statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials": {
       "title": "STAT+: Pharmalittle: We’re reading about mRNA cancer vaccine results, betting on clinical trials, and more",
@@ -12043,7 +11483,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-18T00:50:50.324496+06:00",
-      "last_seen": "2026-12-18T00:50:50.324497+06:00"
+      "last_seen": "2026-12-18T12:09:42.480147+06:00"
     },
     "space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite": {
       "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
@@ -12059,7 +11499,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-18T00:51:01.386521+06:00",
-      "last_seen": "2026-12-18T00:51:01.386525+06:00"
+      "last_seen": "2026-12-18T12:09:52.287018+06:00"
     },
     "space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026": {
       "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
@@ -12092,7 +11532,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-18T00:51:01.768783+06:00",
-      "last_seen": "2026-12-18T00:51:01.768787+06:00"
+      "last_seen": "2026-12-18T12:09:52.461489+06:00"
     },
     "universetoday.com/articles/these-smbh-are-really-close-together-and-could-merge-in-2-billion-years": {
       "title": "These SMBH Are Really Close Together and Could Merge in 2 Billion Years",
@@ -12125,7 +11565,745 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-18T00:51:02.135546+06:00",
-      "last_seen": "2026-12-18T00:51:02.135547+06:00"
+      "last_seen": "2026-12-18T12:09:52.675649+06:00"
+    },
+    "phys.org/news/2026-12-edna-sample-north-pole.html": {
+      "title": "Researcher takes second-ever eDNA sample at the North Pole",
+      "url": "https://phys.org/news/2026-12-edna-sample-north-pole.html",
+      "canonical": "phys.org/news/2026-12-edna-sample-north-pole.html",
+      "published_dt": "2026-12-18T10:00:01+06:00",
+      "published_date": "2026-12-18T10:00:01+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Only two scientists have taken eDNA samples from North Pole waters, and one of them is FIU marine biologist Diego Cardeñosa, who collected his samples earlier this year. Standing on sea ice at the geographic North Pole, where every time zone on Earth meets and the sun never sets, he lowered a pump into the Arctic Ocean and filtered 50 liters (13 gallons) of water through a coaster-sized piece of paper 44 times over 18 days.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/fiu-researcher-takes-s.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.251798+06:00",
+      "last_seen": "2026-12-18T12:09:37.251803+06:00"
+    },
+    "phys.org/news/2026-12-glp1-drugs-retailers-overhaul-policies.html": {
+      "title": "GLP‑1 drugs are forcing retailers to overhaul return policies for clothes",
+      "url": "https://phys.org/news/2026-12-glp1-drugs-retailers-overhaul-policies.html",
+      "canonical": "phys.org/news/2026-12-glp1-drugs-retailers-overhaul-policies.html",
+      "published_dt": "2026-12-18T09:40:01+06:00",
+      "published_date": "2026-12-18T09:40:01+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Easy return policies have always been one of the biggest draws for online shopping. Not sure what's right? Just order that sweater in two or three sizes and send back the ones that don't fit.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-thin-man-puts-on-a-p.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.251953+06:00",
+      "last_seen": "2026-12-18T12:09:37.251957+06:00"
+    },
+    "phys.org/news/2026-12-art.html": {
+      "title": "In the art of apologizing, timing matters",
+      "url": "https://phys.org/news/2026-12-art.html",
+      "canonical": "phys.org/news/2026-12-art.html",
+      "published_dt": "2026-12-18T09:20:01+06:00",
+      "published_date": "2026-12-18T09:20:01+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Saying \"I'm sorry\" may seem like an obvious first step after breaking someone's trust. But deciding when to apologize can be more complicated. Is it better to wait until hurt feelings have settled? If it isn't delivered right away, will you have missed the moment? A new paper co-authored by Einav Hart, assistant professor of management at the Costello College of Business at George Mason University, looks into underexplored nuances around apologies and timing.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/apologizing.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.252085+06:00",
+      "last_seen": "2026-12-18T12:09:37.252088+06:00"
+    },
+    "phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html": {
+      "title": "There's no way to 'de‑extinct' lost species—and it distracts from the urgency of saving living ones",
+      "url": "https://phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html",
+      "canonical": "phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html",
+      "published_dt": "2026-12-18T09:00:03+06:00",
+      "published_date": "2026-12-18T09:00:03+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "This week's announcement that U.S. biotech company Colossal Biosciences is setting up operations in New Zealand to focus on \"resurrecting\" the moa was again accompanied by promises that reviving long-lost species could have some biodiversity conservation benefit.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/gray-wolf.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.252213+06:00",
+      "last_seen": "2026-12-18T12:09:37.252216+06:00"
+    },
+    "phys.org/news/2026-12-school-gun-violence-health-door.html": {
+      "title": "What actually prevents school gun violence? Public health research points beyond door locks and security cameras",
+      "url": "https://phys.org/news/2026-12-school-gun-violence-health-door.html",
+      "canonical": "phys.org/news/2026-12-school-gun-violence-health-door.html",
+      "published_dt": "2026-12-18T08:40:02+06:00",
+      "published_date": "2026-12-18T08:40:02+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Firearms are the leading cause of death among children and teens in the U.S. Since the 1999 mass shooting at Columbine High School in Colorado, nearly 400,000 students in kindergarten through 12th grade have been exposed to gun violence at school.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/closed-school-door.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.252359+06:00",
+      "last_seen": "2026-12-18T12:09:37.252364+06:00"
+    },
+    "phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html": {
+      "title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates",
+      "url": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
+      "canonical": "phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
+      "published_dt": "2026-12-18T08:20:04+06:00",
+      "published_date": "2026-12-18T08:20:04+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Researchers from the Shanghai Astronomical Observatory (SHAO) of the Chinese Academy of Sciences (CAS), in collaboration with Jinan University, have made new progress in near-Earth asteroid (NEA) orbit determination. By combining artificial intelligence (AI) with traditional celestial mechanics, the team has proposed a new method for the initial orbit determination of NEAs from too-short-arc (TSA) observations.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/researchers-develop-ai-20.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.252491+06:00",
+      "last_seen": "2026-12-18T12:09:37.252495+06:00"
+    },
+    "phys.org/news/2026-12-tech-centers-insatiable-critical-minerals.html": {
+      "title": "Mining to meet tech and data centers' insatiable need for critical minerals is fueling river pollution around the world",
+      "url": "https://phys.org/news/2026-12-tech-centers-insatiable-critical-minerals.html",
+      "canonical": "phys.org/news/2026-12-tech-centers-insatiable-critical-minerals.html",
+      "published_dt": "2026-12-18T08:00:02+06:00",
+      "published_date": "2026-12-18T08:00:02+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "On the west coast of the Australian island of Tasmania, the King River carries the legacy of a copper boom that began in the 1890s. For more than a century, the Mount Lyell mine discharged millions of tons of toxic tailings into the river system. Acid drainage still seeps into the river from the now-closed mine, and Tasmania's Environment Protection Authority describes stretches of the lower King as \"biologically dead.\"",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/the-king-river-in-aust.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.252616+06:00",
+      "last_seen": "2026-12-18T12:09:37.252619+06:00"
+    },
+    "phys.org/news/2026-12-hungry-martian-microbes-red-planet.html": {
+      "title": "Could hungry Martian microbes be breathing in the Red Planet's thin air?",
+      "url": "https://phys.org/news/2026-12-hungry-martian-microbes-red-planet.html",
+      "canonical": "phys.org/news/2026-12-hungry-martian-microbes-red-planet.html",
+      "published_dt": "2026-12-18T07:40:04+06:00",
+      "published_date": "2026-12-18T07:40:04+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Follow the water. That has been the mantra of NASA's search for life on Mars for decades. Rovers have driven through dried-up lakebeds and river deltas, looking for signs of life. So far, they have effectively found none. But according to a new hypothesis in a paper available as a preprint on arXiv from astrobiologist Jan Špaček, founder of IMPRESS Spaceworks and a researcher at the Foundation for Applied Molecular Evolution, that might be because they are looking for the wrong things.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/could-hungry-martian-m.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.252736+06:00",
+      "last_seen": "2026-12-18T12:09:37.252739+06:00"
+    },
+    "phys.org/news/2026-12-social-decisions-limited.html": {
+      "title": "How does trust arise? Modeling social decisions with limited data",
+      "url": "https://phys.org/news/2026-12-social-decisions-limited.html",
+      "canonical": "phys.org/news/2026-12-social-decisions-limited.html",
+      "published_dt": "2026-12-18T07:00:06+06:00",
+      "published_date": "2026-12-18T07:00:06+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Social decisions—such as whether and to what extent we trust someone—are shaped by complex processes. However, measuring these realistically is difficult, and the data collected often capture only a small fraction of them.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-does-trust-arise.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.252962+06:00",
+      "last_seen": "2026-12-18T12:09:37.252965+06:00"
+    },
+    "phys.org/news/2026-12-cruelty-wild-animals-exposes-power.html": {
+      "title": "Cruelty toward wild animals exposes power struggles and political motives",
+      "url": "https://phys.org/news/2026-12-cruelty-wild-animals-exposes-power.html",
+      "canonical": "phys.org/news/2026-12-cruelty-wild-animals-exposes-power.html",
+      "published_dt": "2026-12-18T07:00:04+06:00",
+      "published_date": "2026-12-18T07:00:04+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "The horrific details of an investigation into the torture and killing of dozens of black bears in North Carolina—along with the disruption of a bear-poaching ring in the state—are the latest in a long line of incidents demonstrating the expansive nature of violence against predatory animals.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/black-bear.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.253081+06:00",
+      "last_seen": "2026-12-18T12:09:37.253085+06:00"
+    },
+    "phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html": {
+      "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
+      "url": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
+      "canonical": "phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
+      "published_dt": "2026-12-18T06:40:06+06:00",
+      "published_date": "2026-12-18T06:40:06+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "In December 2026, astronomers claimed the detection of three exomoons—moons orbiting a distant exoplanet. The findings are published in The Astrophysical Journal Letters. If confirmed, this finding would show that moons orbiting planets are not limited to our solar system.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/an-illustration-of-a-l-1.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.253200+06:00",
+      "last_seen": "2026-12-18T12:09:37.253203+06:00"
+    },
+    "phys.org/news/2026-12-twitch-chats-resemble-joyce-streams.html": {
+      "title": "Some Twitch chats resemble Joyce's streams of consciousness",
+      "url": "https://phys.org/news/2026-12-twitch-chats-resemble-joyce-streams.html",
+      "canonical": "phys.org/news/2026-12-twitch-chats-resemble-joyce-streams.html",
+      "published_dt": "2026-12-18T06:40:04+06:00",
+      "published_date": "2026-12-18T06:40:04+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Conversations in some live-stream chats exhibit a hidden statistical order similar to patterns previously observed in literary works employing the stream-of-consciousness technique. Polish theoretical physicists made this surprising discovery using multifractal analysis. The researchers examined messages posted by thousands of users of the popular streaming platform Twitch.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/some-twitch-chats-rese.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.253315+06:00",
+      "last_seen": "2026-12-18T12:09:37.253318+06:00"
+    },
+    "phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html": {
+      "title": "FDA approves first blood test to detect over 50 cancers—but caveats about its effectiveness remain",
+      "url": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
+      "canonical": "phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html",
+      "published_dt": "2026-12-18T06:20:03+06:00",
+      "published_date": "2026-12-18T06:20:03+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "When a blood test comes along that claims to be able to screen for over 50 cancers at once in a single blood draw before symptoms appear—as is the case for the Galleri test, by the biotech company GRAIL—it might seem like society has a holy grail of modern medicine at its fingertips, akin to the notorious claim from Elizabeth Holmes' defunct company Theranos that it could run multiple lab tests from one drop of blood.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/blood-test-1.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.253460+06:00",
+      "last_seen": "2026-12-18T12:09:37.253467+06:00"
+    },
+    "phys.org/news/2026-12-conversational-ai-tool-easier-proteins.html": {
+      "title": "Conversational AI tool makes it easier to learn what proteins do",
+      "url": "https://phys.org/news/2026-12-conversational-ai-tool-easier-proteins.html",
+      "canonical": "phys.org/news/2026-12-conversational-ai-tool-easier-proteins.html",
+      "published_dt": "2026-12-18T06:20:01+06:00",
+      "published_date": "2026-12-18T06:20:01+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "A team led by engineers at the University of California San Diego has developed an artificial intelligence tool that can predict and explain what proteins do in everyday language, as well as suggest biological roles that may not have been previously documented.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/conversational-ai-tool.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.253590+06:00",
+      "last_seen": "2026-12-18T12:09:37.253594+06:00"
+    },
+    "phys.org/news/2026-12-scientists-aroma-christmas-trees.html": {
+      "title": "Scientists measure the changing aroma of Christmas trees",
+      "url": "https://phys.org/news/2026-12-scientists-aroma-christmas-trees.html",
+      "canonical": "phys.org/news/2026-12-scientists-aroma-christmas-trees.html",
+      "published_dt": "2026-12-18T06:00:06+06:00",
+      "published_date": "2026-12-18T06:00:06+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "As many as 30 million Christmas trees are sold each year in the United States, and their piney, nostalgic aroma is an important factor for buyers. Scientists at Washington State University are studying how that scent changes as trees go from freshly cut to fully dried out, with Christmas-season display in between.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/composite-featuring-a.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.253715+06:00",
+      "last_seen": "2026-12-18T12:09:37.253719+06:00"
+    },
+    "phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html": {
+      "title": "Strong hurricanes are decaying faster after landfall while weaker storms linger longer",
+      "url": "https://phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html",
+      "canonical": "phys.org/news/2026-12-strong-hurricanes-decaying-faster-landfall.html",
+      "published_dt": "2026-12-18T06:00:04+06:00",
+      "published_date": "2026-12-18T06:00:04+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Strong tropical cyclones are weakening faster after landfall than they did in past decades, while weaker storms are persisting longer, according to a study led by The University of Texas at Austin. The researchers link these opposing trends to changes in wind patterns, moisture and other conditions associated with a warming climate. They say that this diverging behavior is creating different threats for inland and coastal communities.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/strong-hurricanes-are.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.253832+06:00",
+      "last_seen": "2026-12-18T12:09:37.253835+06:00"
+    },
+    "phys.org/news/2026-12-dna-spools-drugs-enzymes-linked.html": {
+      "title": "Glowing DNA spools speed the search for drugs targeting two enzymes linked to pancreatic cancer",
+      "url": "https://phys.org/news/2026-12-dna-spools-drugs-enzymes-linked.html",
+      "canonical": "phys.org/news/2026-12-dna-spools-drugs-enzymes-linked.html",
+      "published_dt": "2026-12-18T05:40:06+06:00",
+      "published_date": "2026-12-18T05:40:06+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Inside every cell, about 2 meters (6.6 feet) of DNA are packed by wrapping around proteins called histones. Each of these \"spools\" is a nucleosome. Chemical marks are deposited on the histones and act as labels, telling the cell which parts of the genome to read and which to keep silent. This is known as epigenetic regulation, and it is carried out by families of enzymes that write these marks, read them or erase them.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-new-method-to-speed-1.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.253945+06:00",
+      "last_seen": "2026-12-18T12:09:37.253948+06:00"
+    },
+    "phys.org/news/2026-12-community-linked-court.html": {
+      "title": "Community service linked to fewer repeat court appearances",
+      "url": "https://phys.org/news/2026-12-community-linked-court.html",
+      "canonical": "phys.org/news/2026-12-community-linked-court.html",
+      "published_dt": "2026-12-18T05:40:04+06:00",
+      "published_date": "2026-12-18T05:40:04+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "People who receive a community service order instead of a short prison term are less likely to be convicted again afterward and stay employed longer on average. This is shown by research by associate professor Hilde Wermink and colleagues involving more than 20,000 convicted individuals.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/fewer-repeat-court-app.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.254055+06:00",
+      "last_seen": "2026-12-18T12:09:37.254058+06:00"
+    },
+    "phys.org/news/2026-12-bacteria-occupy-confined-spaces.html": {
+      "title": "How swimming bacteria occupy confined spaces",
+      "url": "https://phys.org/news/2026-12-bacteria-occupy-confined-spaces.html",
+      "canonical": "phys.org/news/2026-12-bacteria-occupy-confined-spaces.html",
+      "published_dt": "2026-12-18T05:20:06+06:00",
+      "published_date": "2026-12-18T05:20:06+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Bacteria are ubiquitous in the environment, even occupying pores and channels barely wider than the cells themselves. Although crowding and frictional forces make these tight spaces hard to enter, some bacteria still find their way inside.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/illustration-of-green.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.254319+06:00",
+      "last_seen": "2026-12-18T12:09:37.254323+06:00"
+    },
+    "phys.org/news/2026-12-arrows-dont-christmas-packaging-recycled.html": {
+      "title": "Those three arrows don't always mean your Christmas packaging can be recycled",
+      "url": "https://phys.org/news/2026-12-arrows-dont-christmas-packaging-recycled.html",
+      "canonical": "phys.org/news/2026-12-arrows-dont-christmas-packaging-recycled.html",
+      "published_dt": "2026-12-18T05:20:01+06:00",
+      "published_date": "2026-12-18T05:20:01+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Once the Christmas presents have been unwrapped and the last of the festive food has been eaten, we're often left with a mountain of packaging to clean up.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/those-three-arrows-don.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.254463+06:00",
+      "last_seen": "2026-12-18T12:09:37.254482+06:00"
+    },
+    "phys.org/news/2026-12-world-rarest-sharks-rediscovered-youtube.html": {
+      "title": "One of the world's rarest sharks rediscovered on YouTube after a 100‑year mystery",
+      "url": "https://phys.org/news/2026-12-world-rarest-sharks-rediscovered-youtube.html",
+      "canonical": "phys.org/news/2026-12-world-rarest-sharks-rediscovered-youtube.html",
+      "published_dt": "2026-12-18T05:00:04+06:00",
+      "published_date": "2026-12-18T05:00:04+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Many—perhaps most—people can name a few shark species. Great white. Tiger. Whale shark. So who's heard of the smoothtooth blacktip shark? Not many—and there's a good reason for that. For around 100 years, this species (Carcharhinus leiodon) was known to science from just a single specimen, collected in southern Arabia (what is now eastern Yemen) in 1902. But in 2008, this species unexpectedly turned up in Kuwait, 2,500 km (1,550 miles) from where it was originally found.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/man-holds-shark.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.254605+06:00",
+      "last_seen": "2026-12-18T12:09:37.254608+06:00"
+    },
+    "phys.org/news/2026-12-black-hole-smooth-center-unstable.html": {
+      "title": "A black hole with a smooth center can still be unstable inside at its inner horizon",
+      "url": "https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html",
+      "canonical": "phys.org/news/2026-12-black-hole-smooth-center-unstable.html",
+      "published_dt": "2026-12-18T05:00:01+06:00",
+      "published_date": "2026-12-18T05:00:01+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Can a black hole have a smooth center and still fall apart inside? In Einstein's general relativity, a black hole hides a singularity where curvature runs to infinity and the theory fails. Many quantum-gravity proposals replace that point with a smooth core, forming a regular black hole. In our paper published in Annals of Physics, my colleague Davide Batic and I tested a string-inspired example from center to horizons. Our answer is a warning: A smooth center passes the curvature and path tests, yet the interior stays unstable unless physics beyond the static geometry changes how radiation acts inside.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-black-hole-with-a-sm.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.254732+06:00",
+      "last_seen": "2026-12-18T12:09:37.254735+06:00"
+    },
+    "phys.org/news/2026-12-christmas-tree-worms-crowns-spiders.html": {
+      "title": "Why Christmas tree worms wear crowns and spiders give gifts all year round",
+      "url": "https://phys.org/news/2026-12-christmas-tree-worms-crowns-spiders.html",
+      "canonical": "phys.org/news/2026-12-christmas-tree-worms-crowns-spiders.html",
+      "published_dt": "2026-12-18T04:40:06+06:00",
+      "published_date": "2026-12-18T04:40:06+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Christmas is a visual delight, from decorated trees to sparkling lights. Surprisingly, echoes of these festive symbols can also be found throughout the animal kingdom—and some even resemble Christmas trees or glow like fairy lights.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/christmas-tree-worm.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.254851+06:00",
+      "last_seen": "2026-12-18T12:09:37.254854+06:00"
+    },
+    "phys.org/news/2026-12-soft-bodied-zooplankton-prime-players.html": {
+      "title": "Soft-bodied zooplankton are prime players in carbon flux",
+      "url": "https://phys.org/news/2026-12-soft-bodied-zooplankton-prime-players.html",
+      "canonical": "phys.org/news/2026-12-soft-bodied-zooplankton-prime-players.html",
+      "published_dt": "2026-12-18T04:40:02+06:00",
+      "published_date": "2026-12-18T04:40:02+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Scientists have been greatly underestimating how much carbon moves through zooplankton, new research published in Global Biogeochemical Cycles suggests.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-set-of-translucent-b.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.254967+06:00",
+      "last_seen": "2026-12-18T12:09:37.254971+06:00"
+    },
+    "phys.org/news/2026-12-danish-lego-enthusiast-mathematician-year.html": {
+      "title": "Danish LEGO enthusiast and mathematician completes 20-year quest to figure out how many ways 11 bricks can fit together",
+      "url": "https://phys.org/news/2026-12-danish-lego-enthusiast-mathematician-year.html",
+      "canonical": "phys.org/news/2026-12-danish-lego-enthusiast-mathematician-year.html",
+      "published_dt": "2026-12-18T04:30:04+06:00",
+      "published_date": "2026-12-18T04:30:04+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "Although LEGO bricks may seem simple at first glance, they conceal major unanswered mathematical questions. One of those questions has occupied a mathematician at the University of Copenhagen for 20 years, and now he has a new answer.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/danish-lego-enthusiast-2.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.255089+06:00",
+      "last_seen": "2026-12-18T12:09:37.255092+06:00"
+    },
+    "phys.org/news/2026-12-christmas-tree-inclusive-holiday-local.html": {
+      "title": "Christmas tree inclusive holiday symbol for local governments, researchers find",
+      "url": "https://phys.org/news/2026-12-christmas-tree-inclusive-holiday-local.html",
+      "canonical": "phys.org/news/2026-12-christmas-tree-inclusive-holiday-local.html",
+      "published_dt": "2026-12-18T04:30:01+06:00",
+      "published_date": "2026-12-18T04:30:01+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "The Christmas tree stands tall among the various icons of the holiday season. And for good reason—a majority of local government officials across Pennsylvania see the festive tree as just another mark of the end-of-year holidays rather than a religious symbol, according to a new study led by researchers at Penn State.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/outdoor-christmas-tree.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.255204+06:00",
+      "last_seen": "2026-12-18T12:09:37.255207+06:00"
+    },
+    "phys.org/news/2026-12-zinc-moon-lost-elements-giant.html": {
+      "title": "Let that zinc in: How the moon may have lost its light elements without a giant impact",
+      "url": "https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html",
+      "canonical": "phys.org/news/2026-12-zinc-moon-lost-elements-giant.html",
+      "published_dt": "2026-12-18T04:20:03+06:00",
+      "published_date": "2026-12-18T04:20:03+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "At some point in its history, our moon appears to have lost something: its volatiles. These light elements—like nitrogen, sulfur or zinc—vaporize or evaporate easily. They're fickle, even somewhat dramatic. Give them the chance to escape, and they will flee into the vacuum of space.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/graphic-showing-the-ea.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.255330+06:00",
+      "last_seen": "2026-12-18T12:09:37.255333+06:00"
+    },
+    "phys.org/news/2026-12-qa-years-loop-quantum-gravity.html": {
+      "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
+      "url": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+      "canonical": "phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+      "published_dt": "2026-12-18T04:10:01+06:00",
+      "published_date": "2026-12-18T04:10:01+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as Einstein's theory of gravity—and quantum mechanics. But because these theories have fundamentally different ways of describing physics, they cannot be used together as is. One field that arose to help bridge that gap is loop quantum gravity, sparked by a landmark paper by a Penn State professor that celebrates its 40th anniversary this year.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/qa-how-40-years-of-loo.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.255479+06:00",
+      "last_seen": "2026-12-18T12:09:37.255483+06:00"
+    },
+    "phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html": {
+      "title": "Extreme cold advance paves the way for interconnected quantum computers",
+      "url": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
+      "canonical": "phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
+      "published_dt": "2026-12-18T04:00:04+06:00",
+      "published_date": "2026-12-18T04:00:04+06:00",
+      "source": "Phys.org",
+      "region": "Science",
+      "excerpt": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must become significantly larger than they are today. Researchers at Chalmers University of Technology in Sweden have now taken an important step toward connecting multiple quantum computers into networks—a solution that could prove crucial for large-scale quantum computing in the future.",
+      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/breakthrough-in-extrem.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:37.255595+06:00",
+      "last_seen": "2026-12-18T12:09:37.255599+06:00"
+    },
+    "livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced": {
+      "title": "Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits",
+      "url": "https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced",
+      "canonical": "livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced",
+      "published_dt": "2026-12-18T03:11:41+06:00",
+      "published_date": "2026-12-18T03:11:41+06:00",
+      "source": "Live Science",
+      "region": "Science",
+      "excerpt": "Simulations of more than 1.5 billion orbits and an analysis of ancient Greek texts suggest the biblical guiding star never moved across the first-century sky.",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZhTyj8UwVHFofXbkUY7YCm-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:38.110788+06:00",
+      "last_seen": "2026-12-18T12:09:38.110794+06:00"
+    },
+    "livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany": {
+      "title": "7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany",
+      "url": "https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany",
+      "canonical": "livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany",
+      "published_dt": "2026-12-18T02:40:31+06:00",
+      "published_date": "2026-12-18T02:40:31+06:00",
+      "source": "Live Science",
+      "region": "Science",
+      "excerpt": "A 7,000-year-old skull with evidence of scalping is giving archaeologists new information about violence in Stone Age Europe.",
+      "image": "https://cdn.mos.cms.futurecdn.net/HGiZzMqnDwsPtCEpHLEvSN-1920-80.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:38.110932+06:00",
+      "last_seen": "2026-12-18T12:09:38.110936+06:00"
+    },
+    "livescience.com/archaeology/human-evolution/humans-settled-in-arabia-more-than-100-000-years-ago-stone-tools-suggest-but-a-climatic-shift-doomed-them-to-fail": {
+      "title": "Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail",
+      "url": "https://www.livescience.com/archaeology/human-evolution/humans-settled-in-arabia-more-than-100-000-years-ago-stone-tools-suggest-but-a-climatic-shift-doomed-them-to-fail",
+      "canonical": "livescience.com/archaeology/human-evolution/humans-settled-in-arabia-more-than-100-000-years-ago-stone-tools-suggest-but-a-climatic-shift-doomed-them-to-fail",
+      "published_dt": "2026-12-18T01:00:00+06:00",
+      "published_date": "2026-12-18T01:00:00+06:00",
+      "source": "Live Science",
+      "region": "Science",
+      "excerpt": "Early human migrations out of Africa failed because the climate dramatically worsened, turning the Arabian Peninsula into an arid landscape, a new study finds.",
+      "image": "https://cdn.mos.cms.futurecdn.net/MNAzJP8tUAmX5J5kYZre73-1920-80.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-18T12:09:38.111068+06:00",
+      "last_seen": "2026-12-18T12:09:38.111072+06:00",
+      "posted_at": "2026-12-18T12:13:18.623015+06:00"
+    },
+    "livescience.com/physics-mathematics/particle-physics/physicists-are-planning-a-new-giant-telescope-beneath-antarctica-to-search-for-mysterious-ghost-particles-and-its-8-times-bigger-than-the-last-one": {
+      "title": "Physicists are planning a new, giant telescope beneath Antarctica to search for mysterious 'ghost' particles — and it's 8 times bigger than the last one",
+      "url": "https://www.livescience.com/physics-mathematics/particle-physics/physicists-are-planning-a-new-giant-telescope-beneath-antarctica-to-search-for-mysterious-ghost-particles-and-its-8-times-bigger-than-the-last-one",
+      "canonical": "livescience.com/physics-mathematics/particle-physics/physicists-are-planning-a-new-giant-telescope-beneath-antarctica-to-search-for-mysterious-ghost-particles-and-its-8-times-bigger-than-the-last-one",
+      "published_dt": "2026-12-18T00:54:19+06:00",
+      "published_date": "2026-12-18T00:54:19+06:00",
+      "source": "Live Science",
+      "region": "Science",
+      "excerpt": "Researchers have received NSF funding to plan IceCube-Gen2, a giant upgrade to the IceCube observatory that discovered high-energy astrophysical neutrinos at the South Pole.",
+      "image": "https://cdn.mos.cms.futurecdn.net/FKKAPs9vkJXSorQfHJdcbn-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-18T12:09:38.111202+06:00",
+      "last_seen": "2026-12-18T12:09:38.111206+06:00",
+      "posted_at": "2026-12-18T12:13:07.874285+06:00"
+    },
+    "sciencealert.com/massive-first-physicists-achieve-record-breaking-superconductivity-at-temperatures-close-to-freezing": {
+      "title": "Breaking: Physicists Achieve Record-Breaking Superconductivity at Temperatures Close to Freezing",
+      "url": "https://www.sciencealert.com/massive-first-physicists-achieve-record-breaking-superconductivity-at-temperatures-close-to-freezing",
+      "canonical": "sciencealert.com/massive-first-physicists-achieve-record-breaking-superconductivity-at-temperatures-close-to-freezing",
+      "published_dt": "2026-12-18T08:51:04+06:00",
+      "published_date": "2026-12-18T08:51:04+06:00",
+      "source": "ScienceAlert",
+      "region": "Science",
+      "excerpt": "In triplicate! ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:38.405713+06:00",
+      "last_seen": "2026-12-18T12:09:38.405719+06:00"
+    },
+    "sciencealert.com/japans-upside-down-lunar-lander-finds-evidence-the-moon-once-turned-inside-out": {
+      "title": "Japan's Upside-Down Lunar Lander Finds Evidence The Moon Once Turned Inside Out",
+      "url": "https://www.sciencealert.com/japans-upside-down-lunar-lander-finds-evidence-the-moon-once-turned-inside-out",
+      "canonical": "sciencealert.com/japans-upside-down-lunar-lander-finds-evidence-the-moon-once-turned-inside-out",
+      "published_dt": "2026-12-18T01:00:00+06:00",
+      "published_date": "2026-12-18T01:00:00+06:00",
+      "source": "ScienceAlert",
+      "region": "Science",
+      "excerpt": "Proof you can land on your nose and still be useful! ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:38.406001+06:00",
+      "last_seen": "2026-12-18T12:09:38.406006+06:00"
+    },
+    "insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium": {
+      "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
+      "url": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium/",
+      "canonical": "insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium",
+      "published_dt": "2026-12-18T05:36:04+06:00",
+      "published_date": "2026-12-18T05:36:04+06:00",
+      "source": "Inside Climate News",
+      "region": "Science",
+      "excerpt": "Georgia has become one of the country’s leading markets for data center development, and the industry’s growth shows little sign of slowing. But growing concerns over electricity costs and the demands of powering the industry’s expansion are prompting a closer look at that growth. The Public Service Commission recently voted to make data centers pay […]",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:42.403419+06:00",
+      "last_seen": "2026-12-18T12:09:42.403425+06:00"
+    },
+    "statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway": {
+      "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+      "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
+      "canonical": "statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway",
+      "published_dt": "2026-12-18T04:22:42+06:00",
+      "published_date": "2026-12-18T04:22:42+06:00",
+      "source": "STAT",
+      "region": "Science",
+      "excerpt": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone.",
+      "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2294926849-1024x576.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:42.479367+06:00",
+      "last_seen": "2026-12-18T12:09:42.479374+06:00"
+    },
+    "statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb": {
+      "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
+      "url": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
+      "canonical": "statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb",
+      "published_dt": "2026-12-18T03:53:42+06:00",
+      "published_date": "2026-12-18T03:53:42+06:00",
+      "source": "STAT",
+      "region": "Science",
+      "excerpt": "The Trump administration is tightening eligibility for a federal drug discount program after finding some clinics serving people with STD and tuberculosis “misused” it.",
+      "image": "https://www.statnews.com/wp-content/uploads/2022/06/AdobeStock_395000478-1024x576.jpeg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:42.479521+06:00",
+      "last_seen": "2026-12-18T12:09:42.479525+06:00"
+    },
+    "space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi": {
+      "title": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+      "canonical": "space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+      "published_dt": "2026-12-18T06:04:09+06:00",
+      "published_date": "2026-12-18T06:04:09+06:00",
+      "source": "Space.com",
+      "region": "Science",
+      "excerpt": "NASA announced today (Dec. 17) that it's targeting Jan. 19 for the next launch of Boeing's Starliner spacecraft, which will kick off an uncrewed mission to the International Space Station.",
+      "image": "https://cdn.mos.cms.futurecdn.net/FptayWxBpNdu4CXmEpiCL7-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:52.286397+06:00",
+      "last_seen": "2026-12-18T12:09:52.286403+06:00"
+    },
+    "space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel": {
+      "title": "On this day in space! Dec. 17, 2012: NASA's twin GRAIL spacecraft crash into the moon after running out of fuel",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel",
+      "canonical": "space.com/space-exploration/on-this-day-in-space-dec-17-2012-nasas-twin-grail-spacecraft-crash-into-the-moon-after-running-out-of-fuel",
+      "published_dt": "2026-12-18T03:57:09+06:00",
+      "published_date": "2026-12-18T03:57:09+06:00",
+      "source": "Space.com",
+      "region": "Science",
+      "excerpt": "On Dec. 17, 2012, NASA's twin GRAIL spacecraft crashed into the moon after running out of fuel. Here's why it mattered.",
+      "image": "https://cdn.mos.cms.futurecdn.net/cHFkDSpwcRCrKRwdtzXfEE-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:52.286553+06:00",
+      "last_seen": "2026-12-18T12:09:52.286556+06:00"
+    },
+    "space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker": {
+      "title": "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
+      "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker",
+      "canonical": "space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker",
+      "published_dt": "2026-12-18T03:00:00+06:00",
+      "published_date": "2026-12-18T03:00:00+06:00",
+      "source": "Space.com",
+      "region": "Science",
+      "excerpt": "Before Denis Villeneuve brought a certain je ne sais quoi to Dune, Mark Wahlberg's BFF was gearing up to bring Arrakis to life.",
+      "image": "https://cdn.mos.cms.futurecdn.net/g49TZx7jeLog7EqsgnaXTa-1920-80.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:52.286746+06:00",
+      "last_seen": "2026-12-18T12:09:52.286751+06:00"
+    },
+    "space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video": {
+      "title": "This stunning sci-fi short about an alien and an astronaut will break your heart in just 11 minutes (video)",
+      "url": "https://www.space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video",
+      "canonical": "space.com/entertainment/space-movies-shows/this-stunning-sci-fi-short-about-an-alien-and-an-astronaut-will-break-your-heart-in-just-11-minutes-video",
+      "published_dt": "2026-12-18T02:00:00+06:00",
+      "published_date": "2026-12-18T02:00:00+06:00",
+      "source": "Space.com",
+      "region": "Science",
+      "excerpt": "Even in space, your crush isn't always who you want them to be.",
+      "image": "https://cdn.mos.cms.futurecdn.net/Am4ZSGRm96HaDcSpJGLYbF-1920-80.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:52.286887+06:00",
+      "last_seen": "2026-12-18T12:09:52.286891+06:00"
+    },
+    "astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026": {
+      "title": "The Sky This Week from December 18 to 25: The winter solstice",
+      "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/",
+      "canonical": "astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026",
+      "published_dt": "2026-12-18T12:00:00+06:00",
+      "published_date": "2026-12-18T12:00:00+06:00",
+      "source": "Astronomy Magazine",
+      "region": "Science",
+      "excerpt": "Friday, December 18The Moon passes 7° north of Saturn at 5 A.M. EST. You can catch them together in the early evening sky, high in the south, with the Moon in central Pisces and naked-eye Saturn to its lower right, just over the celestial border in Cetus. Later tonight, look east for the sky’s brightest Continue reading \"The Sky This Week from December 18 to 25: The winter solstice\" The post The Sky This Week from December 18 to 25: The winter solstice appeared first on Astronomy Magazine .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:52.461093+06:00",
+      "last_seen": "2026-12-18T12:09:52.461098+06:00"
+    },
+    "universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan": {
+      "title": "The Latest Signatory to the Artemis Accords is Kazakhstan",
+      "url": "https://www.universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan",
+      "canonical": "universetoday.com/articles/the-latest-signatory-to-the-artemis-accords-is-kazakhstan",
+      "published_dt": "2026-12-18T04:45:19+06:00",
+      "published_date": "2026-12-18T04:45:19+06:00",
+      "source": "Universe Today",
+      "region": "Science",
+      "excerpt": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords, expanding the coalition of nations working alongside the U.S. to advance the goal of lunar exploration and development in a safe and transparent way.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:52.657181+06:00",
+      "last_seen": "2026-12-18T12:09:52.657186+06:00"
+    },
+    "universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search": {
+      "title": "Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search",
+      "url": "https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
+      "canonical": "universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
+      "published_dt": "2026-12-18T04:08:52+06:00",
+      "published_date": "2026-12-18T04:08:52+06:00",
+      "source": "Universe Today",
+      "region": "Science",
+      "excerpt": "When the Habitable Worlds Observatory begins its search for Earth-like worlds, it needs something to compare its observations to. NASA's OSIRIS-APEX mission, an extension of its OSIRIS-REx asteroid sampling mission, stepped in to help. During a slingshot flyby, it captured observations of Earth and its ocean glint from 16 million km away. The data can be used a reference in the HWO mission.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:52.657451+06:00",
+      "last_seen": "2026-12-18T12:09:52.657457+06:00"
+    },
+    "universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast": {
+      "title": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
+      "url": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
+      "canonical": "universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
+      "published_dt": "2026-12-18T02:39:47+06:00",
+      "published_date": "2026-12-18T02:39:47+06:00",
+      "source": "Universe Today",
+      "region": "Science",
+      "excerpt": "Traditionally, people think of asteroids as stoic pieces of rock slowly moving through space. They’re often depicted that way in videos, and for the bigger examples of them in the solar system, that image is largely correct. But at smaller scales, the rules change completely, at least according to a study published in Astronomy & Astrophysics earlier this year by astronomers using the newly commissioned Two-meter Twin Telescope (TTT) at the Teide Observatory in Spain. According to the paper, the vast majority of small asteroids near Earth are rotating extremely quickly.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-18T12:09:52.675170+06:00",
+      "last_seen": "2026-12-18T12:09:52.675177+06:00"
     }
   },
   "events": {
@@ -12232,108 +12410,6 @@
       "status": "published",
       "message_id": 1296
     },
-    "velocity_reconstruction_from_ksz_with_spt_3g_and_desi_ls": {
-      "event_id": "velocity_reconstruction_from_ksz_with_spt_3g_and_desi_ls",
-      "canonical_url": "arxiv.org/abs/2611.21721",
-      "original_url": "https://arxiv.org/abs/2611.21721",
-      "source": "arXiv Astronomy",
-      "region": "Science",
-      "topic": "Astrophysics",
-      "institution": "South Pole Telescope Collaboration / DESI",
-      "event_cluster_id": "evt_4ff9af3a99",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "South Pole Telescope Achieves First Velocity Reconstruction via kSZ with DESI Data",
-      "summary": "Using SPT-3G maps and DESI Legacy Imaging Survey galaxies, researchers detect galaxy‑velocity correlations and velocity power spectrum, constraining primordial non‑Gaussianity.",
-      "highlights": [
-        "Galaxy‑velocity correlation detected with signal‑to‑noise ratio 11.2 across 95‑220 GHz bands",
-        "Velocity power spectrum measured with signal‑to‑noise ratio 8.1, including first detection at 220 GHz",
-        "Reconstructed velocities provide new constraints on local‑type primordial non‑Gaussianity, yielding fₙₗ=‑38⁺⁶¹_‑61",
-        "Foreground modeling separates thermal Sunyaev‑Zel'dovich effect and cosmic infrared background contributions"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-11-18T11:00:00+06:00",
-      "selected_at": "2026-11-18T14:24:33.316638+06:00",
-      "status": "published",
-      "message_id": 1176
-    },
-    "2611_22417v1": {
-      "event_id": "2611_22417v1",
-      "canonical_url": "arxiv.org/abs/2611.22417",
-      "original_url": "https://arxiv.org/abs/2611.22417",
-      "source": "arXiv Astronomy",
-      "region": "Science",
-      "topic": "Physics",
-      "institution": "arXiv Astronomy",
-      "event_cluster_id": "evt_abe383311d",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Relativistic Tidal Excitation of g‑ and i‑Modes Could Reveal Neutron Star Interiors",
-      "summary": "A fully relativistic scattering study shows that crust‑core interface i‑modes may produce detectable gravitational‑wave phase shifts, while g‑modes remain elusive.",
-      "highlights": [
-        "Crust‑core i‑modes with high shear speeds generate the largest predicted phase shifts",
-        "Direct g‑mode excitation stays below detection thresholds even for strong stratification",
-        "Hadron‑quark interface i‑modes are unlikely to be observed with next‑generation detectors"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-11-18T11:00:00+06:00",
-      "selected_at": "2026-11-18T14:24:37.456032+06:00",
-      "status": "published",
-      "message_id": 1177
-    },
-    "gw_calibration_o4": {
-      "event_id": "gw_calibration_o4",
-      "canonical_url": "arxiv.org/abs/2611.21850",
-      "original_url": "https://arxiv.org/abs/2611.21850",
-      "source": "arXiv Astronomy",
-      "region": "Science",
-      "topic": "Physics",
-      "institution": "LIGO Scientific Collaboration",
-      "event_cluster_id": "evt_a738ac8225",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Global Photon Calibrator Standards Sharpened for O4 Gravitational‑Wave Run",
-      "summary": "During the O4 observing run, improved photon‑calibrator reference standards from NIST and PTB boosted calibration accuracy across the worldwide gravitational‑wave detector network.",
-      "highlights": [
-        "A three‑year NIST‑PTB bilateral comparison established tighter laser power standards for photon calibrators.",
-        "Transfer standards calibrated at NIST and PTB were propagated to reference power sensors at each observatory.",
-        "Calibration uncertainties were reduced, enhancing the precision of high‑signal‑to‑noise gravitational‑wave detections."
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-11-18T11:00:00+06:00",
-      "selected_at": "2026-11-18T14:24:41.611319+06:00",
-      "status": "published",
-      "message_id": 1178
-    },
-    "2611_22387v1": {
-      "event_id": "2611_22387v1",
-      "canonical_url": "arxiv.org/abs/2611.22387",
-      "original_url": "https://arxiv.org/abs/2611.22387",
-      "source": "arXiv Astronomy",
-      "region": "Science",
-      "topic": "Physics",
-      "institution": "arXiv Astronomy",
-      "event_cluster_id": "evt_ca159d5a08",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Velocity‑Dependent Dark Matter Annihilation Leaves Distinct Imprints on Cosmic Gamma‑Ray Maps",
-      "summary": "A new halo‑model analysis shows that velocity‑dependent WIMP annihilation produces unique signatures in the unresolved gamma‑ray background when cross‑correlated with large‑scale structure.",
-      "highlights": [
-        "Researchers model annihilation cross section as σv∝vⁿ for n = –1, 0, 2, 4.",
-        "Velocity dependence shifts the dominant halo mass range and alters effective bias and redshift distribution.",
-        "Forecasts using Fermi‑LAT UGRB and 2MRS galaxies predict detectable differences between s‑wave and Sommerfeld‑like scenarios.",
-        "Cross‑correlation method complements traditional gamma‑ray intensity searches, tightening constraints on dark‑matter particle"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-11-18T11:00:00+06:00",
-      "selected_at": "2026-11-18T14:24:45.739214+06:00",
-      "status": "published",
-      "message_id": 1179
-    },
     "14": {
       "event_id": "14",
       "canonical_url": "livescience.com/planet-earth/climate-change/nasa-map-shows-unprecedented-el-nino-fueling-californias-record-marine-heat-wave",
@@ -12358,32 +12434,6 @@
       "selected_at": "2026-12-17T03:51:25.620192+06:00",
       "status": "published",
       "message_id": 1405
-    },
-    "juno_cpc_structure": {
-      "event_id": "juno_cpc_structure",
-      "canonical_url": "arxiv.org/abs/2611.21841",
-      "original_url": "https://arxiv.org/abs/2611.21841",
-      "source": "arXiv Astronomy",
-      "region": "Science",
-      "topic": "Planetary Science",
-      "institution": "NASA/Juno Team",
-      "event_cluster_id": "evt_3af103a71e",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Juno Microwave Radiometer Maps 3‑D Structure of Jupiter’s Polar Cyclones",
-      "summary": "Juno’s microwave data from 2023‑2024 reveal that northern cyclones have modest ammonia depletion near 5 bar and warm‑core signatures, unlike the central cyclone.",
-      "highlights": [
-        "Eight northern cyclones show enhanced microwave brightness and ~5 bar ammonia depletion.",
-        "Five cyclones exhibit twice the ammonia loss and deeper localized heating than the other three.",
-        "The central polar cyclone displays little microwave contrast despite its cloudy appearance in visible and infrared images.",
-        "Findings suggest CPCs and the central cyclone arise from distinct dynamical regimes, challenging prior models."
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-11-18T11:00:00+06:00",
-      "selected_at": "2026-11-18T14:24:54.053281+06:00",
-      "status": "published",
-      "message_id": 1181
     },
     "new_discovery_reveals_what_may_be_holding_back_room_temperature_superconductors": {
       "event_id": "new_discovery_reveals_what_may_be_holding_back_room_temperature_superconductors",
@@ -18288,6 +18338,84 @@
       "selected_at": "2026-12-18T00:57:50.040136+06:00",
       "status": "published",
       "message_id": 1421
+    },
+    "icecube_gen2_funding_announcement": {
+      "event_id": "icecube_gen2_funding_announcement",
+      "canonical_url": "livescience.com/physics-mathematics/particle-physics/physicists-are-planning-a-new-giant-telescope-beneath-antarctica-to-search-for-mysterious-ghost-particles-and-its-8-times-bigger-than-the-last-one",
+      "original_url": "https://www.livescience.com/physics-mathematics/particle-physics/physicists-are-planning-a-new-giant-telescope-beneath-antarctica-to-search-for-mysterious-ghost-particles-and-its-8-times-bigger-than-the-last-one",
+      "source": "Live Science",
+      "region": "Science",
+      "topic": "Astrophysics",
+      "institution": "IceCube Collaboration (University of Wisconsin‑Madison)",
+      "event_cluster_id": "evt_b2dc8fac31",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Giant IceCube-Gen2 Telescope Planned Beneath Antarctic Ice to Hunt Ghost Particles",
+      "summary": "A $17 million NSF grant advances plans for IceCube-Gen2, an eight‑times larger neutrino observatory beneath the South Pole to pinpoint ultra‑high‑energy cosmic neutrinos.",
+      "highlights": [
+        "NSF awarded a $17 million grant for IceCube-Gen2 planning.",
+        "IceCube-Gen2 will be eight times larger than the current IceCube detector.",
+        "The project adds radio‑frequency antennas to capture ultra‑high‑energy neutrino signals.",
+        "Construction could span 10 years with an estimated $500 million total cost."
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-18T00:54:19+06:00",
+      "selected_at": "2026-12-18T12:13:07.874469+06:00",
+      "status": "published",
+      "message_id": 1422
+    },
+    "fusion_plasma_5_5h_record": {
+      "event_id": "fusion_plasma_5_5h_record",
+      "canonical_url": "livescience.com/planet-earth/nuclear-energy/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours",
+      "original_url": "https://www.livescience.com/planet-earth/nuclear-energy/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours",
+      "source": "Live Science",
+      "region": "Science",
+      "topic": "Physics",
+      "institution": "Energy Singularity (China)",
+      "event_cluster_id": "evt_2a53a00b8c",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Chinese firm Energy Singularity breaks fusion plasma record with 5.5‑hour run",
+      "summary": "Energy Singularity’s HH70 tokamak sustained a steady‑state plasma for 19,835 seconds, surpassing Japan’s 2003 record and advancing long‑duration fusion research.",
+      "highlights": [
+        "The HH70 tokamak held plasma for 5.5 hours (19,835 seconds), beating the previous 18,974‑second record of Japan’s TRIAM‑1M.",
+        "The reactor uses high‑temperature superconducting magnets, enabling efficient magnetic confinement without excessive cooling",
+        "Earlier HH70 runs reached 18 million °F (10 million °C), indicating progress toward temperatures needed for commercial fusion.",
+        "The International Atomic Energy Agency cites fusion’s clean‑energy potential with no long‑lived radioactive waste."
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-17T23:07:04+06:00",
+      "selected_at": "2026-12-18T12:13:13.143269+06:00",
+      "status": "published",
+      "message_id": 1423
+    },
+    "early_human_settlement_in_arabia_study": {
+      "event_id": "early_human_settlement_in_arabia_study",
+      "canonical_url": "livescience.com/archaeology/human-evolution/humans-settled-in-arabia-more-than-100-000-years-ago-stone-tools-suggest-but-a-climatic-shift-doomed-them-to-fail",
+      "original_url": "https://www.livescience.com/archaeology/human-evolution/humans-settled-in-arabia-more-than-100-000-years-ago-stone-tools-suggest-but-a-climatic-shift-doomed-them-to-fail",
+      "source": "Live Science",
+      "region": "Science",
+      "topic": "Evolution",
+      "institution": "Max Planck Institute for Evolutionary Anthropology (Germany)",
+      "event_cluster_id": "evt_71deee2105",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Early Human Expansion into Arabia Stalled 100,000 Years Ago, Study Finds",
+      "summary": "Stone tools dated to 109,000‑95,000 years ago show early Homo sapiens entered humid Arabia but vanished as climate dried, ending a pre‑70,000‑year migration wave.",
+      "highlights": [
+        "Nubian Levallois artifacts in Dhofar, Oman, were dated using optically stimulated luminescence to 109,000‑95,000 years ago",
+        "The sites were occupied during a wet phase when the desert was grassland with abundant water and game",
+        "When the climate shifted to arid conditions, the tool tradition disappeared, suggesting the population could not survive",
+        "The findings illustrate how environmental change likely halted an early out‑of‑Africa expansion before the successful"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-18T01:00:00+06:00",
+      "selected_at": "2026-12-18T12:13:18.623047+06:00",
+      "status": "published",
+      "message_id": 1424
     }
   },
   "event_clusters": {
@@ -61334,7 +61462,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-18T00:52:14.915647+06:00",
+      "last_seen": "2026-12-18T12:11:06.268548+06:00",
       "headline": "Nuclear fusion record smashed as Chinese company sustains superhot plasma for 5.5 hours"
     },
     "evt_28073e7a98": {
@@ -61346,7 +61474,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-18T00:52:14.915675+06:00",
+      "last_seen": "2026-12-18T12:11:06.268554+06:00",
       "headline": "Part of the pituitary gland originated as a paired organ in the mouth, fish fossils suggest"
     },
     "evt_25d776608f": {
@@ -61358,19 +61486,19 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-18T00:52:14.915678+06:00",
+      "last_seen": "2026-12-18T12:11:06.268537+06:00",
       "headline": "Scanning tunneling microscopy reveals quadruple spin-texture locking in an altermagnet"
     },
     "evt_b729a0e7ca": {
       "event_id": "evt_b729a0e7ca",
-      "topic": "Astrophysics",
+      "topic": "Astronomy",
       "region": "Science",
       "sources": [
         "Phys.org"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-18T00:52:14.915686+06:00",
+      "last_seen": "2026-12-18T12:11:06.268519+06:00",
       "headline": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals"
     },
     "evt_b2bee195cc": {
@@ -61382,7 +61510,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-18T00:52:14.915688+06:00",
+      "last_seen": "2026-12-18T12:11:06.268592+06:00",
       "headline": "Weather systems increase heat release from the ocean to the atmosphere worldwide"
     },
     "evt_9fd1810c15": {
@@ -61466,7 +61594,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-18T00:52:14.915719+06:00",
+      "last_seen": "2026-12-18T12:11:06.268579+06:00",
       "headline": "Study links a La Niña-like Pacific Ocean trend to western wildfire growth"
     },
     "evt_e6032d04b3": {
@@ -61478,14 +61606,143 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-18T00:52:14.915725+06:00",
+      "last_seen": "2026-12-18T12:11:06.268588+06:00",
       "headline": "From dinosaurs to owls: The 170-million-year evolution of leg feathers"
+    },
+    "evt_89c27c4946": {
+      "event_id": "evt_89c27c4946",
+      "topic": "Astronomy",
+      "region": "Science",
+      "sources": [
+        "Phys.org"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-18T12:11:06.268495+06:00",
+      "headline": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life"
+    },
+    "evt_e78351c538": {
+      "event_id": "evt_e78351c538",
+      "topic": "Physics",
+      "region": "Science",
+      "sources": [
+        "Phys.org"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-18T12:11:06.268529+06:00",
+      "headline": "A black hole with a smooth center can still be unstable inside at its inner horizon"
+    },
+    "evt_b2dc8fac31": {
+      "event_id": "evt_b2dc8fac31",
+      "topic": "Astrophysics",
+      "region": "Science",
+      "sources": [
+        "Live Science"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-18T12:11:06.268533+06:00",
+      "headline": "Physicists are planning a new, giant telescope beneath Antarctica to search for mysterious 'ghost' particles — and it's 8 times bigger than the last one"
+    },
+    "evt_2922aaf180": {
+      "event_id": "evt_2922aaf180",
+      "topic": "Biomedical Research",
+      "region": "Science",
+      "sources": [
+        "Phys.org"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-18T12:11:06.268544+06:00",
+      "headline": "FDA approves first blood test to detect over 50 cancers—but caveats about its effectiveness remain"
+    },
+    "evt_98ea0583d0": {
+      "event_id": "evt_98ea0583d0",
+      "topic": "Climate Science",
+      "region": "Science",
+      "sources": [
+        "Phys.org"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-18T12:11:06.268559+06:00",
+      "headline": "Strong hurricanes are decaying faster after landfall while weaker storms linger longer"
+    },
+    "evt_67799cbd6a": {
+      "event_id": "evt_67799cbd6a",
+      "topic": "Quantum Physics",
+      "region": "Science",
+      "sources": [
+        "Phys.org"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-18T12:11:06.268562+06:00",
+      "headline": "Extreme cold advance paves the way for interconnected quantum computers"
+    },
+    "evt_3e503a33f5": {
+      "event_id": "evt_3e503a33f5",
+      "topic": "Environmental Science",
+      "region": "Science",
+      "sources": [
+        "Phys.org"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-18T12:11:06.268567+06:00",
+      "headline": "Could the rise of weight-loss medications also have an environmental upside?"
+    },
+    "evt_3d5f1396f4": {
+      "event_id": "evt_3d5f1396f4",
+      "topic": "Astronomy",
+      "region": "Science",
+      "sources": [
+        "Phys.org"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-18T12:11:06.268571+06:00",
+      "headline": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates"
+    },
+    "evt_87496f8a81": {
+      "event_id": "evt_87496f8a81",
+      "topic": "Planetary Science",
+      "region": "Science",
+      "sources": [
+        "Universe Today"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-18T12:11:06.268575+06:00",
+      "headline": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast"
+    },
+    "evt_71deee2105": {
+      "event_id": "evt_71deee2105",
+      "topic": "Evolution",
+      "region": "Science",
+      "sources": [
+        "Live Science"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-18T12:11:06.268584+06:00",
+      "headline": "Humans settled in Arabia more than 100,000 years ago, stone tools suggest — but a climatic shift doomed them to fail"
+    },
+    "evt_48cb07cd34": {
+      "event_id": "evt_48cb07cd34",
+      "topic": "Environmental Science",
+      "region": "Science",
+      "sources": [
+        "Phys.org"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-18T12:11:06.268597+06:00",
+      "headline": "Consuming vegetables grown with treated human urine is safe, study shows"
     }
   },
   "posted_event_ids": [
-    "evt_1b59779c37",
-    "evt_bf5753d230",
-    "evt_4e1641a936",
     "evt_27cb670362",
     "evt_1f10b1da99",
     "evt_fe8deac855",
@@ -61982,15 +62239,12 @@
     "evt_8b649518fe",
     "evt_262e8844e1",
     "evt_d22a3073d5",
-    "evt_f9325eeba9"
+    "evt_f9325eeba9",
+    "evt_b2dc8fac31",
+    "evt_2a53a00b8c",
+    "evt_71deee2105"
   ],
   "recent_titles": [
-    "light driven winds explain bright galaxies seen by jwst",
-    "ancient dna reveals unexpected baltic origins of germanic and celtic languages",
-    "global storm models reach 220 meter resolution on fugaku supercomputer",
-    "rare substellar companions survive common envelope evolution around white dwarfs",
-    "metal rich barium stars reveal i process signatures near solar metallicity",
-    "3d simulations reveal stellar convection masks m dwarf exoplanet signals",
     "decaying dark matter heats halos alters density profiles study finds",
     "chex mate shows azimuthal median recovers true cluster gas densities",
     "desi halo stars pinpoint milky way mass and concentration",
@@ -62390,17 +62644,20 @@
     "tightest orbiting supermassive black hole pair discovered 2 billion years after big bang",
     "soft robotic heart replicates hfpef to study common failure",
     "us bills target betting on clinical trials as mrna cancer vaccine shows promise",
-    "tamiflu fails to improve survival in critically ill flu patients"
+    "tamiflu fails to improve survival in critically ill flu patients",
+    "giant icecube gen2 telescope planned beneath antarctic ice to hunt ghost particles",
+    "chinese firm energy singularity breaks fusion plasma record with 5 5 hour run",
+    "early human expansion into arabia stalled 100 000 years ago study finds"
   ],
   "category_coverage": {
     "Chemical Biology": "2026-11-12T04:49:14.482863+06:00",
     "Materials Science": "2026-12-17T20:15:24.237906+06:00",
     "Cosmology": "2026-11-26T15:27:17.062952+06:00",
     "Climate Science": "2026-12-17T12:54:46.069588+06:00",
-    "Physics": "2026-12-10T10:08:01.801856+06:00",
+    "Physics": "2026-12-18T12:13:13.143291+06:00",
     "Neuroscience": "2026-12-16T18:27:06.091417+06:00",
     "Energy Science": "2026-12-06T00:07:41.633064+06:00",
-    "Evolution": "2026-12-01T23:13:06.963496+06:00",
+    "Evolution": "2026-12-18T12:13:18.623065+06:00",
     "AI for Science": "2026-12-15T06:25:28.616046+06:00",
     "Molecular Biology": "2026-11-07T13:15:03.352809+06:00",
     "Biology": "2026-12-16T18:27:11.309331+06:00",
@@ -62410,7 +62667,7 @@
     "Astronomy": "2026-12-18T00:57:18.058928+06:00",
     "Biomedical Research": "2026-12-18T00:57:43.649275+06:00",
     "Paleontology": "2026-12-12T14:52:31.646492+06:00",
-    "Astrophysics": "2026-12-18T00:57:31.265452+06:00",
+    "Astrophysics": "2026-12-18T12:13:07.874499+06:00",
     "Condensed Matter": "2026-12-07T15:32:50.560593+06:00",
     "Astrobiology": "2026-12-17T03:51:15.576746+06:00",
     "Mathematics": "2026-10-20T00:31:59.718783+06:00",
