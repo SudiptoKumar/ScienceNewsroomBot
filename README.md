@@ -1,6 +1,31 @@
-# TheScienceNewsroom V1.2
+<div align="center">
 
-> Automated science-news intelligence for Telegram, powered by GitHub Actions, Exa, and Cerebras, using the same proven runtime architecture as the Tech Newsroom bot with a science-specific editorial intelligence layer.
+<img src=".github/assets/logo.jpg" alt="Science Newsroom logo" width="112" height="112" />
+
+# Science Newsroom
+
+**Automated science news intelligence for Telegram.**
+
+Science-specific editorial intelligence on the proven Newsroom runtime.
+
+[![Live](https://img.shields.io/badge/Live-@ScienceNewsroom-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://t.me/ScienceNewsroom)
+[![Telegram%20Newsroom](https://img.shields.io/badge/Telegram%20Newsroom-111111?style=for-the-badge)](#tech-stack)
+
+**[Open Science Newsroom](https://t.me/ScienceNewsroom)**
+
+</div>
+
+## Screenshots
+
+<div align="center">
+
+<img src=".github/assets/screenshot-desktop.png" alt="Science Newsroom desktop screenshot" width="820" />
+
+| Phone |
+| :---: |
+| <img src=".github/assets/screenshot-phone.png" alt="Science Newsroom phone screenshot" width="300" /> |
+
+</div>
 
 TheScienceNewsroom discovers, filters, ranks, verifies, clusters, and publishes the most important science stories to **@ScienceNewsroom**. The bot is designed to find meaningful scientific developments rather than simply collect everything containing the word "science".
 
@@ -559,3 +584,56 @@ V1.1 restores the same source-validation layer used by the Tech bot and adds reg
 This release fixes a production Telegram publishing failure found in GitHub Actions. The V1.2 publishing path called `telegram_call()` from `send_rich_photo()` but the function was not present in the Science bot, causing the run to terminate immediately after the first image was prepared.
 
 V1.3 restores the proven Telegram HTTP/retry layer used by the Tech Newsroom architecture and adds a self-test regression for the Telegram call path, including simulated HTTP 429 retry handling.
+
+## Privacy and safety
+
+- Bot tokens and API keys live in GitHub Actions secrets, never in the repository.
+- Only public channel posts are published; no reader data is collected.
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Runtime | GitHub Actions |
+| Language | Python |
+| Publishing | Telegram Bot API |
+| Editorial AI | Cerebras |
+
+## Author
+
+**Sudipto Kumar (Karn)**
+
+[Portfolio](https://sudiptokumar.vercel.app) · [GitHub](https://github.com/SudiptoKumar) · [LinkedIn](https://www.linkedin.com/in/sudipto-kumar) · [Support](https://buymeacoffee.com/sudiptokumar)
+
+## Features
+
+| Feature | What it does |
+| --- | --- |
+| Discovery | Finds fresh science newsroom stories from trusted sources |
+| Editorial ranking | Scores and selects only high-value items |
+| Verification | Checks facts and sources before publishing |
+| Image cards | Clean photo cards with source branding |
+| Scheduling | Runs automatically on GitHub Actions |
+| Deduplication | Never repeats the same story |
+
+## How it works
+
+1. **Discover** — collect candidate stories from trusted sources.
+2. **Rank** — score relevance, freshness and materiality.
+3. **Verify** — check the facts against the source.
+4. **Publish** — post the selected stories to Telegram with image cards.
+
+## Setup
+
+Add the required secrets in GitHub Actions settings (bot token, channel and
+API keys named in the workflow file), then enable the workflow. Never commit
+secret values to the repository.
+
+## Project structure
+
+```text
+.github/workflows/   Scheduled publishing workflow
+*.py                 Discovery, ranking and publishing code
+README.md            This file
+```
+
