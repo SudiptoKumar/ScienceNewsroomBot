@@ -25,6 +25,7 @@ Science-specific editorial intelligence on the proven Newsroom runtime.
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="Science Newsroom phone screenshot" width="300" /> |
 
+
 </div>
 
 TheScienceNewsroom discovers, filters, ranks, verifies, clusters, and publishes the most important science stories to **@ScienceNewsroom**. The bot is designed to find meaningful scientific developments rather than simply collect everything containing the word "science".
@@ -125,58 +126,57 @@ NEWS_MODE=update
 
 The editorial allowlist covers a 50-source science universe. RSS is attempted first where a source exposes a usable feed. Google News RSS and Exa are gap-fill mechanisms restricted to the allowed science domain universe.
 
-| # | Source | Domain | Primary use |
-|---:|---|---|---|
-| 1 | Nature | `nature.com` | Broad research news |
-| 2 | Science / AAAS | `science.org` | Broad research news |
-| 3 | Science News | `sciencenews.org` | Research journalism |
-| 4 | New Scientist | `newscientist.com` | Broad science |
-| 5 | Scientific American | `scientificamerican.com` | Broad science |
-| 6 | Quanta Magazine | `quantamagazine.org` | Fundamental science and mathematics |
-| 7 | Phys.org | `phys.org` | Broad research discovery |
-| 8 | ScienceDaily | `sciencedaily.com` | Research discovery |
-| 9 | EurekAlert! | `eurekalert.org` | Institutional research releases |
-| 10 | Live Science | `livescience.com` | Broad science and space |
-| 11 | ScienceAlert | `sciencealert.com` | Research discovery |
-| 12 | The Scientist | `the-scientist.com` | Life sciences |
-| 13 | Knowable Magazine | `knowablemagazine.org` | Research explainers |
-| 14 | Cosmos Magazine | `cosmosmagazine.com` | Broad science |
-| 15 | The Conversation | `theconversation.com` | Academic research reporting |
-| 16 | Physics World | `physicsworld.com` | Physics |
-| 17 | American Physical Society | `aps.org` | Physics |
-| 18 | C&EN | `cen.acs.org` | Chemistry |
-| 19 | Chemistry World | `chemistryworld.com` | Chemistry |
-| 20 | Eos / AGU | `eos.org` | Earth and space science |
-| 21 | Carbon Brief | `carbonbrief.org` | Climate science |
-| 22 | Inside Climate News | `insideclimatenews.org` | Climate/environment |
-| 23 | STAT | `statnews.com` | Biomedical research |
-| 24 | Science Focus | `sciencefocus.com` | Broad science |
-| 25 | NASA Science | `science.nasa.gov` | Space and planetary science |
-| 26 | NASA | `nasa.gov` | Space and Earth science |
-| 27 | ESA | `esa.int` | Space science |
-| 28 | European Southern Observatory | `eso.org` | Astronomy |
-| 29 | NOIRLab | `noirlab.edu` | Astronomy |
-| 30 | Space Telescope Science Institute | `stsci.edu` | Hubble/JWST science |
-| 31 | HubbleSite | `hubblesite.org` | Hubble discoveries |
-| 32 | NASA Webb | `webbtelescope.org` | JWST discoveries |
-| 33 | Chandra X-ray Observatory | `chandra.si.edu` | X-ray astronomy |
-| 34 | JPL | `jpl.nasa.gov` | Planetary science |
-| 35 | Space.com | `space.com` | Space/astronomy journalism |
-| 36 | Sky & Telescope | `skyandtelescope.org` | Astronomy |
-| 37 | Astronomy Magazine | `astronomy.com` | Astronomy |
-| 38 | Universe Today | `universetoday.com` | Astronomy/space |
-| 39 | EarthSky | `earthsky.org` | Astronomy/Earth science |
-| 40 | Sky at Night | `skyatnightmagazine.com` | Astronomy |
-| 41 | arXiv | `arxiv.org` | Preprints, especially physics/astronomy |
-| 42 | bioRxiv | `biorxiv.org` | Biology preprints |
-| 43 | medRxiv | `medrxiv.org` | Medical preprints |
-| 44 | ChemRxiv | `chemrxiv.org` | Chemistry preprints |
-| 45 | EarthArXiv | `eartharxiv.org` | Earth-science preprints |
-| 46 | PubMed | `pubmed.ncbi.nlm.nih.gov` | Biomedical literature |
-| 47 | NASA ADS | `ui.adsabs.harvard.edu` | Astronomy/astrophysics literature |
-| 48 | Crossref | `crossref.org` | Scholarly metadata |
-| 49 | OpenAlex | `openalex.org` | Research discovery/metadata |
-| 50 | Semantic Scholar | `semanticscholar.org` | Research discovery/citations |
+- **1** — Nature · `nature.com` · Broad research news
+- **2** — Science / AAAS · `science.org` · Broad research news
+- **3** — Science News · `sciencenews.org` · Research journalism
+- **4** — New Scientist · `newscientist.com` · Broad science
+- **5** — Scientific American · `scientificamerican.com` · Broad science
+- **6** — Quanta Magazine · `quantamagazine.org` · Fundamental science and mathematics
+- **7** — Phys.org · `phys.org` · Broad research discovery
+- **8** — ScienceDaily · `sciencedaily.com` · Research discovery
+- **9** — EurekAlert! · `eurekalert.org` · Institutional research releases
+- **10** — Live Science · `livescience.com` · Broad science and space
+- **11** — ScienceAlert · `sciencealert.com` · Research discovery
+- **12** — The Scientist · `the-scientist.com` · Life sciences
+- **13** — Knowable Magazine · `knowablemagazine.org` · Research explainers
+- **14** — Cosmos Magazine · `cosmosmagazine.com` · Broad science
+- **15** — The Conversation · `theconversation.com` · Academic research reporting
+- **16** — Physics World · `physicsworld.com` · Physics
+- **17** — American Physical Society · `aps.org` · Physics
+- **18** — C&EN · `cen.acs.org` · Chemistry
+- **19** — Chemistry World · `chemistryworld.com` · Chemistry
+- **20** — Eos / AGU · `eos.org` · Earth and space science
+- **21** — Carbon Brief · `carbonbrief.org` · Climate science
+- **22** — Inside Climate News · `insideclimatenews.org` · Climate/environment
+- **23** — STAT · `statnews.com` · Biomedical research
+- **24** — Science Focus · `sciencefocus.com` · Broad science
+- **25** — NASA Science · `science.nasa.gov` · Space and planetary science
+- **26** — NASA · `nasa.gov` · Space and Earth science
+- **27** — ESA · `esa.int` · Space science
+- **28** — European Southern Observatory · `eso.org` · Astronomy
+- **29** — NOIRLab · `noirlab.edu` · Astronomy
+- **30** — Space Telescope Science Institute · `stsci.edu` · Hubble/JWST science
+- **31** — HubbleSite · `hubblesite.org` · Hubble discoveries
+- **32** — NASA Webb · `webbtelescope.org` · JWST discoveries
+- **33** — Chandra X-ray Observatory · `chandra.si.edu` · X-ray astronomy
+- **34** — JPL · `jpl.nasa.gov` · Planetary science
+- **35** — Space.com · `space.com` · Space/astronomy journalism
+- **36** — Sky & Telescope · `skyandtelescope.org` · Astronomy
+- **37** — Astronomy Magazine · `astronomy.com` · Astronomy
+- **38** — Universe Today · `universetoday.com` · Astronomy/space
+- **39** — EarthSky · `earthsky.org` · Astronomy/Earth science
+- **40** — Sky at Night · `skyatnightmagazine.com` · Astronomy
+- **41** — arXiv · `arxiv.org` · Preprints, especially physics/astronomy
+- **42** — bioRxiv · `biorxiv.org` · Biology preprints
+- **43** — medRxiv · `medrxiv.org` · Medical preprints
+- **44** — ChemRxiv · `chemrxiv.org` · Chemistry preprints
+- **45** — EarthArXiv · `eartharxiv.org` · Earth-science preprints
+- **46** — PubMed · `pubmed.ncbi.nlm.nih.gov` · Biomedical literature
+- **47** — NASA ADS · `ui.adsabs.harvard.edu` · Astronomy/astrophysics literature
+- **48** — Crossref · `crossref.org` · Scholarly metadata
+- **49** — OpenAlex · `openalex.org` · Research discovery/metadata
+- **50** — Semantic Scholar · `semanticscholar.org` · Research discovery/citations
+
 
 Additional allowed API/subdomain hosts are kept in the runtime allowlist where necessary to support source resolution and research metadata without changing the 50-source editorial universe.
 
@@ -592,12 +592,11 @@ V1.3 restores the proven Telegram HTTP/retry layer used by the Tech Newsroom arc
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Runtime | GitHub Actions |
-| Language | Python |
-| Publishing | Telegram Bot API |
-| Editorial AI | Cerebras |
+- **Runtime** — GitHub Actions
+- **Language** — Python
+- **Publishing** — Telegram Bot API
+- **Editorial AI** — Cerebras
+
 
 ## Author
 
@@ -607,14 +606,13 @@ V1.3 restores the proven Telegram HTTP/retry layer used by the Tech Newsroom arc
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Discovery | Finds fresh science newsroom stories from trusted sources |
-| Editorial ranking | Scores and selects only high-value items |
-| Verification | Checks facts and sources before publishing |
-| Image cards | Clean photo cards with source branding |
-| Scheduling | Runs automatically on GitHub Actions |
-| Deduplication | Never repeats the same story |
+- **Discovery** — Finds fresh science newsroom stories from trusted sources
+- **Editorial ranking** — Scores and selects only high-value items
+- **Verification** — Checks facts and sources before publishing
+- **Image cards** — Clean photo cards with source branding
+- **Scheduling** — Runs automatically on GitHub Actions
+- **Deduplication** — Never repeats the same story
+
 
 ## How it works
 
