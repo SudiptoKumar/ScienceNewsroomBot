@@ -1,271 +1,271 @@
 {
   "feeds": {
     "https://www.nature.com/nature.rss": {
-      "etag": "\"95a8ab8b6c455a3e62e1e1488d70b760\"",
+      "etag": "\"161d4b7d4016b0fe6484093c481f324f\"",
       "last_modified": null,
-      "last_checked": "2027-01-01T03:43:04.267864+06:00",
+      "last_checked": "2027-01-01T13:50:42.128647+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.science.org/rss/news_current.xml": {
       "etag": null,
-      "last_modified": "Thu, 31 Dec 2026 20:49:22 GMT",
-      "last_checked": "2027-01-01T03:43:04.452365+06:00",
+      "last_modified": "Fri, 01 Jan 2027 06:58:41 GMT",
+      "last_checked": "2027-01-01T13:50:42.237702+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.sciencenews.org/feed": {
       "etag": "W/\"b38dac24b1a9d7c1ca9b6e158387db85\"",
       "last_modified": "Wed, 30 Dec 2026 16:00:06 GMT",
-      "last_checked": "2027-01-01T03:43:04.639128+06:00",
+      "last_checked": "2027-01-01T13:50:42.323946+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.newscientist.com/feed/home/": {
       "etag": "W/\"c6543d222540b99dc78e906c72b541f2\"",
       "last_modified": "Mon, 16 Nov 2026 17:13:23 GMT",
-      "last_checked": "2027-01-01T03:43:04.950398+06:00",
-      "fail_count": 101,
+      "last_checked": "2027-01-01T13:50:42.406792+06:00",
+      "fail_count": 102,
       "alerted": true
     },
     "https://www.scientificamerican.com/rss/": {
-      "last_checked": "2027-01-01T03:43:05.576172+06:00",
-      "fail_count": 369,
+      "last_checked": "2027-01-01T13:50:42.833374+06:00",
+      "fail_count": 370,
       "alerted": true
     },
     "https://www.quantamagazine.org/feed/": {
       "etag": "\"653553bf94ad9318bc7a8885f3de0630-gzip\"",
       "last_modified": "Wed, 30 Dec 2026 14:09:10 GMT",
-      "last_checked": "2027-01-01T03:43:05.653527+06:00",
+      "last_checked": "2027-01-01T13:50:42.957166+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://phys.org/rss-feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T03:43:05.837426+06:00",
+      "last_checked": "2027-01-01T13:50:43.097081+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.sciencedaily.com/rss/top/science.xml": {
       "etag": null,
       "last_modified": "Thu, 31 Dec 2026 17:12:10 GMT",
-      "last_checked": "2027-01-01T03:43:06.164879+06:00",
+      "last_checked": "2027-01-01T13:50:43.288700+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.eurekalert.org/rss/news.xml": {
-      "last_checked": "2027-01-01T03:43:06.452248+06:00",
-      "fail_count": 369,
+      "last_checked": "2027-01-01T13:50:43.411647+06:00",
+      "fail_count": 370,
       "alerted": true
     },
     "https://www.livescience.com/feeds.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T03:43:06.573291+06:00",
+      "last_checked": "2027-01-01T13:50:43.505094+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.sciencealert.com/feed": {
-      "etag": "W/\"d30f2081a2041d7161ca407f0294a54b\"",
-      "last_modified": "Thu, 31 Dec 2026 18:00:00 GMT",
-      "last_checked": "2027-01-01T03:43:07.214691+06:00",
+      "etag": "W/\"81827a78cc0d260621d9ab29f77a425c\"",
+      "last_modified": "Fri, 01 Jan 2027 04:00:00 GMT",
+      "last_checked": "2027-01-01T13:50:44.137762+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.the-scientist.com/feed": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T03:43:07.387001+06:00",
-      "fail_count": 0,
+      "last_checked": "2027-01-01T13:50:44.386188+06:00",
+      "fail_count": 1,
       "alerted": false
     },
     "https://knowablemagazine.org/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T03:43:07.987346+06:00",
+      "last_checked": "2027-01-01T13:50:45.071950+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://cosmosmagazine.com/feed/": {
-      "last_checked": "2027-01-01T03:43:08.447517+06:00",
-      "fail_count": 369,
+      "last_checked": "2027-01-01T13:50:45.667125+06:00",
+      "fail_count": 370,
       "alerted": true
     },
     "https://theconversation.com/us/topics/science-34/articles.atom": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T03:43:08.729946+06:00",
+      "last_checked": "2027-01-01T13:50:45.967251+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://physicsworld.com/feed/": {
       "etag": "W/\"15070563fc1bb47af9dea658bf7bef3d\"",
       "last_modified": "Thu, 31 Dec 2026 16:00:07 GMT",
-      "last_checked": "2027-01-01T03:43:09.890587+06:00",
+      "last_checked": "2027-01-01T13:50:46.534165+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://physics.aps.org/rss/recent.xml": {
-      "last_checked": "2027-01-01T03:43:10.557566+06:00",
-      "fail_count": 369,
+      "last_checked": "2027-01-01T13:50:46.933491+06:00",
+      "fail_count": 370,
       "alerted": true
     },
     "https://cen.acs.org/articles.rss": {
-      "last_checked": "2027-01-01T03:43:10.901606+06:00",
-      "fail_count": 369,
+      "last_checked": "2027-01-01T13:50:47.173150+06:00",
+      "fail_count": 370,
       "alerted": true
     },
     "https://www.chemistryworld.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T03:43:11.518813+06:00",
+      "last_checked": "2027-01-01T13:50:47.807626+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://eos.org/feed": {
       "etag": "\"8f2b97e21b7ff374224694c651d778d4\"",
       "last_modified": "Wed, 23 Dec 2026 15:35:48 GMT",
-      "last_checked": "2027-01-01T03:43:11.721420+06:00",
+      "last_checked": "2027-01-01T13:50:47.933121+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.carbonbrief.org/feed/": {
-      "etag": "\"52f6b0e389e0a44c51dba9574f58fedd\"",
-      "last_modified": "Wed, 23 Dec 2026 13:19:36 GMT",
-      "last_checked": "2027-01-01T03:43:11.914493+06:00",
+      "etag": "\"4f29ebd03dee32f4fc1b50fe0d03ebf9\"",
+      "last_modified": "Fri, 01 Jan 2027 06:00:00 GMT",
+      "last_checked": "2027-01-01T13:50:48.027467+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://insideclimatenews.org/feed/": {
       "etag": "W/\"366d860e1a89bc5c9a5434f464268e96\"",
       "last_modified": "Thu, 31 Dec 2026 13:11:09 GMT",
-      "last_checked": "2027-01-01T03:43:12.042073+06:00",
+      "last_checked": "2027-01-01T13:50:48.280704+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.statnews.com/feed/": {
       "etag": "W/\"07d2b0f13b7ab518bd0f7c3bfcd5c97d\"",
       "last_modified": "Thu, 31 Dec 2026 18:02:28 GMT",
-      "last_checked": "2027-01-01T03:43:12.214876+06:00",
+      "last_checked": "2027-01-01T13:50:48.348089+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.sciencefocus.com/feed": {
-      "last_checked": "2027-01-01T03:43:15.084566+06:00",
-      "fail_count": 369,
+      "last_checked": "2027-01-01T13:50:50.956868+06:00",
+      "fail_count": 370,
       "alerted": true
     },
     "https://science.nasa.gov/feed/": {
-      "etag": "W/\"97498f47d98b1d4fb936759eb797a748\"",
-      "last_modified": "Thu, 31 Dec 2026 21:43:11 GMT",
-      "last_checked": "2027-01-01T03:43:16.425374+06:00",
+      "etag": "W/\"05aff13134e4b9398b41dfc94a54de6f\"",
+      "last_modified": "Fri, 01 Jan 2027 05:05:16 GMT",
+      "last_checked": "2027-01-01T13:50:51.025075+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.esa.int/rssfeed/Our_Activities/Space_Science": {
       "etag": null,
       "last_modified": "Wed, 04 Nov 2026 15:56:06 GMT",
-      "last_checked": "2027-01-01T03:43:16.965854+06:00",
+      "last_checked": "2027-01-01T13:50:51.163678+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.eso.org/public/news/feed/": {
       "etag": "W/\"95a112b32269aaf785822f6e8f543efa\"",
       "last_modified": "Fri, 18 Dec 2026 11:00:00 GMT",
-      "last_checked": "2027-01-01T03:43:17.853153+06:00",
+      "last_checked": "2027-01-01T13:50:52.126797+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://noirlab.edu/public/news/feed/": {
       "etag": null,
       "last_modified": "Wed, 16 Dec 2026 16:00:00 GMT",
-      "last_checked": "2027-01-01T03:43:18.130739+06:00",
+      "last_checked": "2027-01-01T13:50:52.147757+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.stsci.edu/feeds/news": {
-      "last_checked": "2027-01-01T03:43:18.321910+06:00",
-      "fail_count": 369,
+      "last_checked": "2027-01-01T13:50:52.372715+06:00",
+      "fail_count": 370,
       "alerted": true
     },
     "https://hubblesite.org/resource-gallery/news": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T03:43:22.406732+06:00",
+      "last_checked": "2027-01-01T13:50:56.035517+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://webbtelescope.org/news/feed": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T03:43:22.847817+06:00",
+      "last_checked": "2027-01-01T13:50:56.301186+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://chandra.si.edu/resources/rss.xml": {
-      "last_checked": "2027-01-01T03:43:24.847570+06:00",
-      "fail_count": 369,
+      "last_checked": "2027-01-01T13:50:57.104174+06:00",
+      "fail_count": 370,
       "alerted": true
     },
     "https://www.jpl.nasa.gov/feeds/news/": {
       "etag": null,
       "last_modified": "Tue, 29 Dec 2026 18:22:02 GMT",
-      "last_checked": "2027-01-01T03:43:25.002446+06:00",
+      "last_checked": "2027-01-01T13:50:57.176351+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.space.com/feeds/all": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T03:43:25.255379+06:00",
+      "last_checked": "2027-01-01T13:50:57.270770+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://skyandtelescope.org/feed/": {
       "etag": "W/\"8fe7213c2d1cfb6601ab386c5ee2f4c5\"",
       "last_modified": "Mon, 31 Aug 2026 19:19:30 GMT",
-      "last_checked": "2027-01-01T03:43:25.702545+06:00",
-      "fail_count": 361,
+      "last_checked": "2027-01-01T13:50:57.565679+06:00",
+      "fail_count": 362,
       "alerted": true
     },
     "https://astronomy.com/feed": {
-      "etag": "W/\"e8a33396df43d0945dabe97dd61d1a6a\"",
-      "last_modified": "Thu, 31 Dec 2026 14:00:30 GMT",
-      "last_checked": "2027-01-01T03:43:26.158269+06:00",
+      "etag": "W/\"f1f2ea2a7e59d8d6625be0564441a27b\"",
+      "last_modified": "Fri, 01 Jan 2027 06:01:13 GMT",
+      "last_checked": "2027-01-01T13:50:57.704321+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://universetoday.com/feed/": {
-      "etag": "W/\"6b36ca79-778b\"",
-      "last_modified": "Thu, 31 Dec 2026 21:34:49 GMT",
-      "last_checked": "2027-01-01T03:43:26.483134+06:00",
+      "etag": "W/\"6b3731ec-2970a\"",
+      "last_modified": "Fri, 01 Jan 2027 04:56:12 GMT",
+      "last_checked": "2027-01-01T13:50:57.927539+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://earthsky.org/feed/": {
-      "etag": "W/\"0473daece9cd4547aab8afce697c93c9\"",
-      "last_modified": "Thu, 31 Dec 2026 21:41:22 GMT",
-      "last_checked": "2027-01-01T03:43:26.601492+06:00",
+      "etag": "W/\"d8e39c3d60f3d5b6446af016a9bd526f\"",
+      "last_modified": "Fri, 01 Jan 2027 01:09:37 GMT",
+      "last_checked": "2027-01-01T13:50:58.014987+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.skyatnightmagazine.com/feed": {
-      "last_checked": "2027-01-01T03:43:29.285727+06:00",
-      "fail_count": 369,
+      "last_checked": "2027-01-01T13:51:00.644542+06:00",
+      "fail_count": 370,
       "alerted": true
     },
     "https://export.arxiv.org/rss/astro-ph": {
-      "etag": "e3a8b517dd936dd7312520da452eb6663fab7df41f066816fe3d293ebef5c905",
+      "etag": "ef9ea2673ab0fd0c03b7765c2ec48eeecdda3ea8dadcb2f2d16dadf60b2c244b",
       "last_modified": null,
-      "last_checked": "2027-01-01T03:43:29.422505+06:00",
+      "last_checked": "2027-01-01T13:51:00.730735+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://pubmed.ncbi.nlm.nih.gov/rss/search/1/?term=scientific+research&format=pubmed": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T03:43:29.574874+06:00",
+      "last_checked": "2027-01-01T13:51:00.861895+06:00",
       "fail_count": 0,
       "alerted": false
     }
@@ -285,7 +285,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-08-29T23:22:16.223718+06:00",
-      "last_seen": "2027-01-01T03:43:26.692443+06:00"
+      "last_seen": "2027-01-01T13:50:58.078631+06:00"
     },
     "earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates": {
       "title": "Sun news: Chunk of solar stuff delayed. Maybe today",
@@ -301,295 +301,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-08-29T23:22:16.223926+06:00",
-      "last_seen": "2027-01-01T03:43:26.693818+06:00"
-    },
-    "livescience.com/planet-earth/science-word-of-the-day-wallace-line": {
-      "title": "What does 'Wallace Line' mean?",
-      "url": "https://www.livescience.com/planet-earth/science-word-of-the-day-wallace-line",
-      "canonical": "livescience.com/planet-earth/science-word-of-the-day-wallace-line",
-      "published_dt": "2026-12-27T20:00:00+06:00",
-      "published_date": "2026-12-27T20:00:00+06:00",
-      "source": "Live Science",
-      "region": "Science",
-      "excerpt": "Pronunciation: WAH'-liss line",
-      "image": "https://cdn.mos.cms.futurecdn.net/9hWdWvxhin2shPnKiki9Kk-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:11:32.226523+06:00",
-      "last_seen": "2026-12-28T13:41:08.649877+06:00"
-    },
-    "livescience.com/planet-earth/geology/were-trying-to-understand-what-we-can-anticipate-in-tubes-on-another-planet-meet-the-volcanologist-studying-lava-tubes-on-earth-for-the-moons-future-base": {
-      "title": "'We're trying to understand what we can anticipate in tubes on another planet': Meet the volcanologist studying lava tubes on Earth for the moon's future base",
-      "url": "https://www.livescience.com/planet-earth/geology/were-trying-to-understand-what-we-can-anticipate-in-tubes-on-another-planet-meet-the-volcanologist-studying-lava-tubes-on-earth-for-the-moons-future-base",
-      "canonical": "livescience.com/planet-earth/geology/were-trying-to-understand-what-we-can-anticipate-in-tubes-on-another-planet-meet-the-volcanologist-studying-lava-tubes-on-earth-for-the-moons-future-base",
-      "published_dt": "2026-12-27T18:00:00+06:00",
-      "published_date": "2026-12-27T18:00:00+06:00",
-      "source": "Live Science",
-      "region": "Science",
-      "excerpt": "Brent Garry, a volcanologist at NASA who creates 3D scans of lava tubes on Earth, tells Live Science how the same process can be done on the moon for future lunar missions.",
-      "image": "https://cdn.mos.cms.futurecdn.net/qf5CJ7MgnDgWaJq9ouo6ng-1920-80.gif",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:11:32.226638+06:00",
-      "last_seen": "2026-12-28T13:41:08.650020+06:00"
-    },
-    "livescience.com/space/nasas-roman-telescope-captures-10-million-stars-sparkling-in-the-biggest-galaxy-bound-to-the-milky-way-space-photo-of-the-week": {
-      "title": "NASA's Roman telescope captures 10 million stars sparkling in the biggest galaxy bound to the Milky Way — Space photo of the week",
-      "url": "https://www.livescience.com/space/nasas-roman-telescope-captures-10-million-stars-sparkling-in-the-biggest-galaxy-bound-to-the-milky-way-space-photo-of-the-week",
-      "canonical": "livescience.com/space/nasas-roman-telescope-captures-10-million-stars-sparkling-in-the-biggest-galaxy-bound-to-the-milky-way-space-photo-of-the-week",
-      "published_dt": "2026-12-27T17:00:00+06:00",
-      "published_date": "2026-12-27T17:00:00+06:00",
-      "source": "Live Science",
-      "region": "Science",
-      "excerpt": "The Roman Space Telescope imaged the Large Magellanic Cloud, a satellite galaxy of the Milky Way.",
-      "image": "https://cdn.mos.cms.futurecdn.net/aLZEcPGeAkjBe5dbRcX7Rh-1920-80.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:11:32.226735+06:00",
-      "last_seen": "2026-12-28T13:41:08.650159+06:00"
-    },
-    "livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have": {
-      "title": "What sort of contacts did ancient Rome and China have?",
-      "url": "https://www.livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-      "canonical": "livescience.com/archaeology/what-sort-of-contacts-did-ancient-rome-and-china-have",
-      "published_dt": "2026-12-27T16:00:00+06:00",
-      "published_date": "2026-12-27T16:00:00+06:00",
-      "source": "Live Science",
-      "region": "Science",
-      "excerpt": "China and the Roman Empire both flourished around 2,000 years ago, but what sort of contacts did they have?",
-      "image": "https://cdn.mos.cms.futurecdn.net/4HdE73pqjDheMagibpTyGU-1920-80.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:11:32.226815+06:00",
-      "last_seen": "2026-12-28T13:41:08.650281+06:00"
-    },
-    "sciencealert.com/dna-finally-reveals-the-identity-of-an-african-cryptid-with-a-lions-mane-and-a-leopards-spots": {
-      "title": "DNA Finally Reveals The Identity of an African Cryptid With a Lion's Mane And a Leopard's Spots",
-      "url": "https://www.sciencealert.com/dna-finally-reveals-the-identity-of-an-african-cryptid-with-a-lions-mane-and-a-leopards-spots",
-      "canonical": "sciencealert.com/dna-finally-reveals-the-identity-of-an-african-cryptid-with-a-lions-mane-and-a-leopards-spots",
-      "published_dt": "2026-12-27T18:00:00+06:00",
-      "published_date": "2026-12-27T18:00:00+06:00",
-      "source": "ScienceAlert",
-      "region": "Science",
-      "excerpt": "Not all mysteries need monsters. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:11:32.498434+06:00",
-      "last_seen": "2026-12-28T13:41:08.929176+06:00"
-    },
-    "sciencealert.com/popular-supplement-can-increase-strength-even-without-exercise-study-finds": {
-      "title": "Popular Supplement Can Increase Strength Even Without Exercise, Study Finds",
-      "url": "https://www.sciencealert.com/popular-supplement-can-increase-strength-even-without-exercise-study-finds",
-      "canonical": "sciencealert.com/popular-supplement-can-increase-strength-even-without-exercise-study-finds",
-      "published_dt": "2026-12-27T17:00:00+06:00",
-      "published_date": "2026-12-27T17:00:00+06:00",
-      "source": "ScienceAlert",
-      "region": "Science",
-      "excerpt": "Here's what to know. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:11:32.498638+06:00",
-      "last_seen": "2026-12-28T13:41:08.929440+06:00"
-    },
-    "space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you": {
-      "title": "Our 6 favorite astrophotos of 2026, captured by you",
-      "url": "https://www.space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
-      "canonical": "space.com/stargazing/astrophotography/our-6-favorite-astrophotos-of-2026-captured-by-you",
-      "published_dt": "2026-12-27T19:00:00+06:00",
-      "published_date": "2026-12-27T19:00:00+06:00",
-      "source": "Space.com",
-      "region": "Science",
-      "excerpt": "From northern lights dancing above a Boeing Dreamliner to totality over Greenland, we celebrate some of the most spectacular images shared by our readers and contributors this year.",
-      "image": "https://cdn.mos.cms.futurecdn.net/PsBPz36HRiCqCfZS7pH39e-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:11:47.371442+06:00",
-      "last_seen": "2026-12-28T13:41:21.657607+06:00"
-    },
-    "space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today": {
-      "title": "Watch 2 astronauts take a year-end spacewalk to repair vital ISS cooling system today",
-      "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
-      "canonical": "space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
-      "published_dt": "2026-12-27T17:00:00+06:00",
-      "published_date": "2026-12-27T17:00:00+06:00",
-      "source": "Space.com",
-      "region": "Science",
-      "excerpt": "Two astronauts will continue to work on restoring the International Space Station's cooling system during a spacewalk on Sunday, Dec. 27, 2026.",
-      "image": "https://cdn.mos.cms.futurecdn.net/dSgvraL9w7i8Hk3EtS7fzi-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:11:47.371550+06:00",
-      "last_seen": "2026-12-28T13:41:21.657747+06:00"
-    },
-    "astronomy.com/today-in-the-history-of-astronomy/dec-27-1571-the-birth-of-johannes-kepler": {
-      "title": "Dec. 27, 1571: The birth of Johannes Kepler",
-      "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-27-1571-the-birth-of-johannes-kepler/",
-      "canonical": "astronomy.com/today-in-the-history-of-astronomy/dec-27-1571-the-birth-of-johannes-kepler",
-      "published_dt": "2026-12-27T20:00:00+06:00",
-      "published_date": "2026-12-27T20:00:00+06:00",
-      "source": "Astronomy Magazine",
-      "region": "Science",
-      "excerpt": "In Astronomy’s 2022 list of the 20 greatest astronomers of all time, Associate Editor Michael Bakich put Johannes Kepler, born Dec. 27, 1571, in Germany, at No. 3. He was ranked behind only his boss/collaborator, Tycho Brahe, at No. 2, and Galileo in the top slot. Bakich noted: “Kepler’s importance to astronomy is so great Continue reading \"Dec. 27, 1571: The birth of Johannes Kepler\" The post Dec. 27, 1571: The birth of Johannes Kepler appeared first on Astronomy Magazine .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:11:47.626529+06:00",
-      "last_seen": "2026-12-28T13:41:21.964370+06:00"
-    },
-    "astronomy.com/observing/the-sky-today-sunday-december-27-2026": {
-      "title": "The Sky Today on Sunday, December 27: Split 40 Eridani",
-      "url": "https://www.astronomy.com/observing/the-sky-today-sunday-december-27-2026/",
-      "canonical": "astronomy.com/observing/the-sky-today-sunday-december-27-2026",
-      "published_dt": "2026-12-27T15:00:00+06:00",
-      "published_date": "2026-12-27T15:00:00+06:00",
-      "source": "Astronomy Magazine",
-      "region": "Science",
-      "excerpt": "Looking for a sky event this week? Check out our full Sky This Week column.  December 26: Titan skims north of Saturn Within the waters of Eridanus the River lies Keid, also cataloged as 40 Eridani, a multiple-star system that’s easy to find and a fun challenge to split in the evening sky. By 8 P.M. local Continue reading \"The Sky Today on Sunday, December 27: Split 40 Eridani\" The post The Sky Today on Sunday, December 27: Split 40 Eridani appeared first on Astronomy Magazine .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:11:47.626782+06:00",
-      "last_seen": "2026-12-28T13:41:21.964763+06:00"
-    },
-    "earthsky.org/constellations/aries-heres-your-constellation": {
-      "title": "Aries the Ram is best viewed in December. Have you seen it?",
-      "url": "https://earthsky.org/constellations/aries-heres-your-constellation/",
-      "canonical": "earthsky.org/constellations/aries-heres-your-constellation",
-      "published_dt": "2026-12-27T16:00:00+06:00",
-      "published_date": "2026-12-27T16:00:00+06:00",
-      "source": "EarthSky",
-      "region": "Science",
-      "excerpt": "How to see Aries the Ram in your night sky with its bright star Hamal, plus info about this constellation in astronomy history and mythology. The post Aries the Ram is best viewed in December. Have you seen it? first appeared on EarthSky .",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-27T20:11:48.061342+06:00",
-      "last_seen": "2026-12-28T13:41:22.455559+06:00"
-    },
-    "phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html": {
-      "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
-      "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
-      "canonical": "phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
-      "published_dt": "2026-12-27T21:00:01+06:00",
-      "published_date": "2026-12-27T21:00:01+06:00",
-      "source": "Phys.org",
-      "region": "Science",
-      "excerpt": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
-      "image": "https://scx1.b-cdn.net/csz/news/tmb/2026/ancient-climate-shock.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:04.670995+06:00",
-      "last_seen": "2026-12-28T13:41:07.775037+06:00"
-    },
-    "livescience.com/health/a-rectal-explosion-an-eel-in-a-mans-colon-and-disembodied-voices-predicting-brain-tumors-the-strangest-medical-cases-we-covered-in-2026": {
-      "title": "A 'rectal explosion,' an eel in a man's colon, and disembodied voices predicting brain tumors: The strangest medical cases we covered in 2026",
-      "url": "https://www.livescience.com/health/a-rectal-explosion-an-eel-in-a-mans-colon-and-disembodied-voices-predicting-brain-tumors-the-strangest-medical-cases-we-covered-in-2026",
-      "canonical": "livescience.com/health/a-rectal-explosion-an-eel-in-a-mans-colon-and-disembodied-voices-predicting-brain-tumors-the-strangest-medical-cases-we-covered-in-2026",
-      "published_dt": "2026-12-28T00:00:00+06:00",
-      "published_date": "2026-12-28T00:00:00+06:00",
-      "source": "Live Science",
-      "region": "Science",
-      "excerpt": "A dozen cases from the medical literature highlight myriad unusual conditions and the great lengths doctors took to diagnose them.",
-      "image": "https://cdn.mos.cms.futurecdn.net/QvTPQegQwH3gJ85hKguXTX-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:05.611545+06:00",
-      "last_seen": "2026-12-28T13:41:08.649303+06:00"
-    },
-    "livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress": {
-      "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
-      "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-      "canonical": "livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-      "published_dt": "2026-12-27T22:05:00+06:00",
-      "published_date": "2026-12-27T22:05:00+06:00",
-      "source": "Live Science",
-      "region": "Science",
-      "excerpt": "These are the top 10 artifacts that our readers found most astonishing in 2026.",
-      "image": "https://cdn.mos.cms.futurecdn.net/GvdpWRfwcMbTQPLUBYKJ7J-1920-80.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:05.611696+06:00",
-      "last_seen": "2026-12-28T13:41:08.649468+06:00"
-    },
-    "livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative": {
-      "title": "Is this our earliest known human relative?",
-      "url": "https://www.livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative",
-      "canonical": "livescience.com/archaeology/human-evolution/is-this-our-earliest-known-human-relative",
-      "published_dt": "2026-12-27T21:00:00+06:00",
-      "published_date": "2026-12-27T21:00:00+06:00",
-      "source": "Live Science",
-      "region": "Science",
-      "excerpt": "The way Sahelanthropus tchadensis moved has long been debated. The discovery of a small bump on the front of the thigh bone is \"beyond convincing\" evidence this ape was bipedal.",
-      "image": "https://cdn.mos.cms.futurecdn.net/TGcbTokNwvEHQdUkKtu5Ta-1920-80.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:05.611840+06:00",
-      "last_seen": "2026-12-28T13:41:08.649598+06:00"
-    },
-    "sciencealert.com/scientists-figured-out-how-much-alcohol-youre-going-to-drink-this-christmas": {
-      "title": "Scientists Figured Out How Much Alcohol You're Going to Drink This Holiday Season",
-      "url": "https://www.sciencealert.com/scientists-figured-out-how-much-alcohol-youre-going-to-drink-this-christmas",
-      "canonical": "sciencealert.com/scientists-figured-out-how-much-alcohol-youre-going-to-drink-this-christmas",
-      "published_dt": "2026-12-27T22:00:00+06:00",
-      "published_date": "2026-12-27T22:00:00+06:00",
-      "source": "ScienceAlert",
-      "region": "Science",
-      "excerpt": "Santa might be bringing you a hangover this year. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:05.917384+06:00",
-      "last_seen": "2026-12-28T13:41:08.928647+06:00"
-    },
-    "sciencealert.com/dna-reveals-a-mysterious-population-collapse-in-the-congo-rainforest-1400-years-ago": {
-      "title": "DNA Reveals a Mysterious Population Collapse in The Congo Rainforest 1,400 Years Ago",
-      "url": "https://www.sciencealert.com/dna-reveals-a-mysterious-population-collapse-in-the-congo-rainforest-1400-years-ago",
-      "canonical": "sciencealert.com/dna-reveals-a-mysterious-population-collapse-in-the-congo-rainforest-1400-years-ago",
-      "published_dt": "2026-12-27T21:00:00+06:00",
-      "published_date": "2026-12-27T21:00:00+06:00",
-      "source": "ScienceAlert",
-      "region": "Science",
-      "excerpt": "What happened to those communities? ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
-      "image": "",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:05.917673+06:00",
-      "last_seen": "2026-12-28T13:41:08.928911+06:00"
-    },
-    "space.com/space-exploration/on-this-day-in-space-december-27-2026": {
-      "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-27-2026",
-      "canonical": "space.com/space-exploration/on-this-day-in-space-december-27-2026",
-      "published_dt": "2026-12-27T22:30:24+06:00",
-      "published_date": "2026-12-27T22:30:24+06:00",
-      "source": "Space.com",
-      "region": "Science",
-      "excerpt": "On Dec. 27, 1984, one of the most famous Mars meteorites was found in Antarctica. Here's why it matters to this day.",
-      "image": "https://cdn.mos.cms.futurecdn.net/qDBsQbVUTAL4CvPeEVmphK-1920-80.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T01:24:21.898881+06:00",
-      "last_seen": "2026-12-28T13:41:21.657447+06:00"
+      "last_seen": "2027-01-01T13:50:58.079653+06:00"
     },
     "phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html": {
       "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
@@ -4396,7 +4108,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:25.730161+06:00",
-      "last_seen": "2027-01-01T03:43:05.849167+06:00"
+      "last_seen": "2027-01-01T13:50:43.104951+06:00"
     },
     "phys.org/news/2026-12-deep-bottomless-grooves-materials.html": {
       "title": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
@@ -4412,7 +4124,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:25.730240+06:00",
-      "last_seen": "2027-01-01T03:43:05.849279+06:00"
+      "last_seen": "2027-01-01T13:50:43.105018+06:00"
     },
     "phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html": {
       "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
@@ -4428,7 +4140,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:25.730306+06:00",
-      "last_seen": "2027-01-01T03:43:05.849376+06:00"
+      "last_seen": "2027-01-01T13:50:43.105085+06:00"
     },
     "livescience.com/space/is-this-how-the-milky-way-was-born": {
       "title": "Is this how the Milky Way was born?",
@@ -4444,7 +4156,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:26.529390+06:00",
-      "last_seen": "2027-01-01T03:43:06.909913+06:00"
+      "last_seen": "2027-01-01T13:50:43.742681+06:00"
     },
     "livescience.com/chemistry/science-word-of-the-day-exothermic": {
       "title": "What does 'exothermic' mean?",
@@ -4460,7 +4172,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:26.529549+06:00",
-      "last_seen": "2027-01-01T03:43:06.910115+06:00"
+      "last_seen": "2027-01-01T13:50:43.742824+06:00"
     },
     "livescience.com/health/neuroscience/spontaneous-thought-may-rest-on-special-ripples-of-brain-activity-but-scientists-worry-that-social-media-undermines-them": {
       "title": "Spontaneous thought may rest on special 'ripples' of brain activity — but scientists worry that social media undermines them",
@@ -4476,7 +4188,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:26.529625+06:00",
-      "last_seen": "2027-01-01T03:43:06.910243+06:00"
+      "last_seen": "2027-01-01T13:50:43.742905+06:00"
     },
     "livescience.com/archaeology/human-evolution/10-wild-things-we-learned-about-our-human-ancestors-in-2026-from-a-new-face-for-denisovans-to-the-fact-were-part-ghost": {
       "title": "10 wild things we learned about our human ancestors in 2026, from a new face for Denisovans to the fact we're part 'ghost'",
@@ -4492,7 +4204,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:26.529692+06:00",
-      "last_seen": "2027-01-01T03:43:06.910349+06:00"
+      "last_seen": "2027-01-01T13:50:43.742983+06:00"
     },
     "sciencealert.com/nightmare-inducing-study-reveals-we-share-our-homes-with-more-than-2000-species-of-creepy-crawlies": {
       "title": "Nightmare-Inducing Study Reveals We Share Our Homes With More Than 2,000 Species of Creepy Crawlies",
@@ -4508,7 +4220,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:26.892664+06:00",
-      "last_seen": "2027-01-01T03:43:07.223616+06:00"
+      "last_seen": "2027-01-01T13:50:44.143710+06:00"
     },
     "sciencealert.com/fermented-a2-milk-with-probiotics-from-human-breast-milk-eased-constipation-in-mice": {
       "title": "Fermented A2 Milk With Probiotics From Human Breast Milk Eased Constipation in Mice",
@@ -4524,7 +4236,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:26.892828+06:00",
-      "last_seen": "2027-01-01T03:43:07.223847+06:00"
+      "last_seen": "2027-01-01T13:50:44.143874+06:00"
     },
     "sciencealert.com/the-y-chromosome-may-be-slowly-vanishing-is-a-new-sex-gene-the-future-of-men": {
       "title": "The Y Chromosome May Be Slowly Vanishing. Is a New Sex Gene The Future of Men?",
@@ -4540,7 +4252,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:26.892977+06:00",
-      "last_seen": "2027-01-01T03:43:07.224074+06:00"
+      "last_seen": "2027-01-01T13:50:44.144033+06:00"
     },
     "sciencealert.com/jet-lag-can-actually-impact-your-sleep-for-up-to-two-weeks-after-flying-east": {
       "title": "Jet Lag Can Actually Impact Your Sleep For Up to 2 Weeks After Flying East",
@@ -4556,7 +4268,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:26.893114+06:00",
-      "last_seen": "2027-01-01T03:43:07.224303+06:00"
+      "last_seen": "2027-01-01T13:50:44.144204+06:00"
     },
     "physicsworld.com/a/from-sci-fi-to-spy-fi-the-10-most-read-physics-stories-of-2026": {
       "title": "From sci-fi to spy-fi: the 10 most-read physics stories of 2026",
@@ -4652,7 +4364,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:41.472897+06:00",
-      "last_seen": "2027-01-01T03:43:25.551615+06:00"
+      "last_seen": "2027-01-01T13:50:57.481613+06:00"
     },
     "space.com/space-exploration/on-this-day-in-space-december-31-2026": {
       "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
@@ -4668,7 +4380,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:41.472981+06:00",
-      "last_seen": "2027-01-01T03:43:25.551733+06:00"
+      "last_seen": "2027-01-01T13:50:57.481702+06:00"
     },
     "space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century": {
       "title": "15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'",
@@ -4684,7 +4396,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:41.473050+06:00",
-      "last_seen": "2027-01-01T03:43:25.551851+06:00"
+      "last_seen": "2027-01-01T13:50:57.481782+06:00"
     },
     "space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026": {
       "title": "Travel through cosmic time with the best astronomy images of 2026",
@@ -4700,7 +4412,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:41.473115+06:00",
-      "last_seen": "2027-01-01T03:43:25.551963+06:00"
+      "last_seen": "2027-01-01T13:50:57.481856+06:00"
     },
     "astronomy.com/today-in-the-history-of-astronomy/dec-31-1864-the-birth-of-robert-aitken": {
       "title": "Dec. 31, 1864: The birth of Robert Aitken",
@@ -4716,7 +4428,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:41.801489+06:00",
-      "last_seen": "2026-12-31T21:56:41.801492+06:00"
+      "last_seen": "2027-01-01T13:50:57.711251+06:00"
     },
     "astronomy.com/science/dark-matter-more-than-meets-the-eye": {
       "title": "Dark matter: More than meets the eye",
@@ -4732,7 +4444,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:41.801687+06:00",
-      "last_seen": "2026-12-31T21:56:41.801688+06:00"
+      "last_seen": "2027-01-01T13:50:57.711448+06:00"
     },
     "astronomy.com/observing/the-sky-today-thursday-december-31-2026": {
       "title": "The Sky Today on Thursday, December 31: Find distant Uranus",
@@ -4748,7 +4460,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:41.801881+06:00",
-      "last_seen": "2026-12-31T21:56:41.801882+06:00"
+      "last_seen": "2027-01-01T13:50:57.711652+06:00"
     },
     "universetoday.com/articles/the-quadrantid-meteors-earth-at-perihelion-and-venus-at-dawn-kick-off-the-new-year": {
       "title": "The Quadrantid Meteors, Earth at Perihelion and Venus at Dawn Kick Off the New Year",
@@ -4764,7 +4476,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:42.131452+06:00",
-      "last_seen": "2027-01-01T03:43:26.497019+06:00"
+      "last_seen": "2027-01-01T13:50:57.966099+06:00"
     },
     "universetoday.com/articles/nasa-just-funded-a-self-refilling-balloon-that-could-float-in-venuss-skies-indefinitely": {
       "title": "NASA Just Funded a Self-Refilling Balloon That Could Float in Venus’s Skies Indefinitely",
@@ -4780,7 +4492,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:42.131591+06:00",
-      "last_seen": "2027-01-01T03:43:26.497242+06:00"
+      "last_seen": "2027-01-01T13:50:57.966252+06:00"
     },
     "universetoday.com/articles/a-puzzling-luminous-red-nova-remnant-is-dimming-once-again": {
       "title": "A Puzzling Luminous Red Nova Remnant Is Dimming Once Again",
@@ -4796,7 +4508,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:42.131705+06:00",
-      "last_seen": "2027-01-01T03:43:26.497427+06:00"
+      "last_seen": "2027-01-01T13:50:57.966376+06:00"
     },
     "earthsky.org/astronomy-essentials/star-sirius-torchbearer-of-the-new-year": {
       "title": "New Year’s Star Sirius: Ring in 2027 with our brightest star!",
@@ -4812,7 +4524,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:42.309317+06:00",
-      "last_seen": "2027-01-01T03:43:26.692698+06:00"
+      "last_seen": "2027-01-01T13:50:58.078825+06:00"
     },
     "earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january": {
       "title": "Earth at perihelion — closest to sun — on January 2-3",
@@ -4828,7 +4540,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:42.309476+06:00",
-      "last_seen": "2027-01-01T03:43:26.692924+06:00"
+      "last_seen": "2027-01-01T13:50:58.078993+06:00"
     },
     "earthsky.org/earth/ocmulgee-mounds-national-park-georgia": {
       "title": "Ocmulgee Mounds becomes Georgia’s first national park",
@@ -4844,7 +4556,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:42.309611+06:00",
-      "last_seen": "2027-01-01T03:43:26.693158+06:00"
+      "last_seen": "2027-01-01T13:50:58.079171+06:00"
     },
     "earthsky.org/space/top-10-stories-of-2026": {
       "title": "EarthSky’s top 10 stories of 2026: Mars jellyfish, mini-moon, more!",
@@ -4860,7 +4572,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:42.309742+06:00",
-      "last_seen": "2027-01-01T03:43:26.693396+06:00"
+      "last_seen": "2027-01-01T13:50:58.079338+06:00"
     },
     "earthsky.org/human-world/why-the-new-year-begins-on-january-1": {
       "title": "Why does the New Year begin on January 1?",
@@ -4876,7 +4588,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T21:56:42.309868+06:00",
-      "last_seen": "2027-01-01T03:43:26.693611+06:00"
+      "last_seen": "2027-01-01T13:50:58.079499+06:00"
     },
     "sciencedaily.com/releases/2026/12/261221080228.htm": {
       "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research - Science Daily",
@@ -4972,7 +4684,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-01T03:43:05.848627+06:00",
-      "last_seen": "2027-01-01T03:43:05.848631+06:00"
+      "last_seen": "2027-01-01T13:50:43.104547+06:00"
     },
     "phys.org/news/2026-12-california-storms-rose-parade-delay.html": {
       "title": "California storms force Rose Parade delay as worst yet to come",
@@ -4988,7 +4700,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-01T03:43:05.848756+06:00",
-      "last_seen": "2027-01-01T03:43:05.848759+06:00"
+      "last_seen": "2027-01-01T13:50:43.104646+06:00"
     },
     "phys.org/news/2026-12-eggs-survive-story-inch-gel.html": {
       "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
@@ -5004,7 +4716,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-01T03:43:05.848870+06:00",
-      "last_seen": "2027-01-01T03:43:05.848872+06:00"
+      "last_seen": "2027-01-01T13:50:43.104731+06:00"
     },
     "phys.org/news/2026-12-cry-anger-culture.html": {
       "title": "A cry of anger can sound like fear from one culture to another",
@@ -5020,7 +4732,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-01T03:43:05.848971+06:00",
-      "last_seen": "2027-01-01T03:43:05.848974+06:00"
+      "last_seen": "2027-01-01T13:50:43.104807+06:00"
     },
     "phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html": {
       "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
@@ -5036,7 +4748,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-01T03:43:05.849072+06:00",
-      "last_seen": "2027-01-01T03:43:05.849074+06:00"
+      "last_seen": "2027-01-01T13:50:43.104882+06:00"
     },
     "sciencedaily.com/releases/2026/12/261222065132.htm": {
       "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
@@ -5066,9 +4778,10 @@
       "image": "",
       "discovery": "rss",
       "date_estimated": false,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2027-01-01T03:43:06.183662+06:00",
-      "last_seen": "2027-01-01T03:43:06.183665+06:00"
+      "last_seen": "2027-01-01T03:43:06.183665+06:00",
+      "posted_at": "2027-01-01T13:52:05.826435+06:00"
     },
     "sciencedaily.com/releases/2026/12/261216074032.htm": {
       "title": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
@@ -5133,7 +4846,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-01T03:43:06.909681+06:00",
-      "last_seen": "2027-01-01T03:43:06.909686+06:00"
+      "last_seen": "2027-01-01T13:50:43.742504+06:00"
     },
     "livescience.com/health/immune-system/the-mono-virus-a-key-trigger-for-ms-may-push-immune-cells-into-overdrive": {
       "title": "The 'mono' virus — a key trigger for MS — may push immune cells into overdrive",
@@ -5149,7 +4862,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-01T03:43:06.909807+06:00",
-      "last_seen": "2027-01-01T03:43:06.909810+06:00"
+      "last_seen": "2027-01-01T13:50:43.742601+06:00"
     },
     "sciencealert.com/three-days-of-the-year-stand-out-for-heart-related-deaths-in-the-us-experts-warn": {
       "title": "Three Days of The Year Stand Out For Heart-Related Deaths in The US, Experts Warn",
@@ -5165,7 +4878,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-01T03:43:07.223354+06:00",
-      "last_seen": "2027-01-01T03:43:07.223360+06:00"
+      "last_seen": "2027-01-01T13:50:44.143537+06:00"
     },
     "space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets": {
       "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
@@ -5181,7 +4894,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-01T03:43:25.551481+06:00",
-      "last_seen": "2027-01-01T03:43:25.551487+06:00"
+      "last_seen": "2027-01-01T13:50:57.481516+06:00"
     },
     "newscientist.com/article/2606229-grand-unified-theory-of-maths-may-have-been-partly-solved-by-ai": {
       "title": "‘Grand unified theory’ of maths may have been partly solved by AI - New Scientist",
@@ -5214,6 +4927,134 @@
       "status": "pending",
       "first_seen": "2027-01-01T03:43:37.187045+06:00",
       "last_seen": "2027-01-01T03:43:37.187052+06:00"
+    },
+    "sciencealert.com/a-distinct-new-type-of-diabetes-has-officially-been-recognized-in-the-us": {
+      "title": "A Distinct New Type of Diabetes Has Officially Been Recognized in The US",
+      "url": "https://www.sciencealert.com/a-distinct-new-type-of-diabetes-has-officially-been-recognized-in-the-us",
+      "canonical": "sciencealert.com/a-distinct-new-type-of-diabetes-has-officially-been-recognized-in-the-us",
+      "published_dt": "2027-01-01T10:00:00+06:00",
+      "published_date": "2027-01-01T10:00:00+06:00",
+      "source": "ScienceAlert",
+      "region": "Science",
+      "excerpt": "Introducing type 5. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T13:50:44.143342+06:00",
+      "last_seen": "2027-01-01T13:50:44.143346+06:00"
+    },
+    "carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026": {
+      "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+      "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+      "canonical": "carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+      "published_dt": "2027-01-01T12:00:00+06:00",
+      "published_date": "2027-01-01T12:00:00+06:00",
+      "source": "Carbon Brief",
+      "region": "Science",
+      "excerpt": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data… The post Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026 appeared first on Carbon Brief .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T13:50:48.165018+06:00",
+      "last_seen": "2027-01-01T13:50:48.165021+06:00"
+    },
+    "astronomy.com/observing/sky-this-month-january-2027": {
+      "title": "January 2027: What’s in the sky this month?",
+      "url": "https://www.astronomy.com/observing/sky-this-month-january-2027/",
+      "canonical": "astronomy.com/observing/sky-this-month-january-2027",
+      "published_dt": "2027-01-01T12:01:00+06:00",
+      "published_date": "2027-01-01T12:01:00+06:00",
+      "source": "Astronomy Magazine",
+      "region": "Science",
+      "excerpt": "Mars is gaining size quickly and rises well before midnight, visible along with Jupiter in Leo. These late-night attractions are preceded by Mercury, Saturn, and Neptune. Viewing Mercury is a twilight-only hobby. Saturn is best in the early evening, and binoculars will show Neptune standing nearby. Venus dominates the morning sky, grabbing the attention of Continue reading \"January 2027: What’s in the sky this month?\" The post January 2027: What’s in the sky this month? appeared first on Astronomy Magazine .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T13:50:57.710592+06:00",
+      "last_seen": "2027-01-01T13:50:57.710596+06:00"
+    },
+    "astronomy.com/observing/january-2027-whats-in-the-southern-hemisphere-sky-this-month": {
+      "title": "January 2027: What’s in the Southern Hemisphere sky this month?",
+      "url": "https://www.astronomy.com/observing/january-2027-whats-in-the-southern-hemisphere-sky-this-month/",
+      "canonical": "astronomy.com/observing/january-2027-whats-in-the-southern-hemisphere-sky-this-month",
+      "published_dt": "2027-01-01T12:00:00+06:00",
+      "published_date": "2027-01-01T12:00:00+06:00",
+      "source": "Astronomy Magazine",
+      "region": "Science",
+      "excerpt": "Saturn remains the only naked-eye planet visible in the early evening sky as the year begins. The ringed planet resides in northwestern Cetus the Whale, just across that constellation’s border with Pisces the Fish. At magnitude 0.7, Saturn stands out as the brightest object in this relatively unremarkable part of sky. You’ll definitely want to Continue reading \"January 2027: What’s in the Southern Hemisphere sky this month?\" The post January 2027: What’s in the Southern Hemisphere sky this month? appeared first on Astronomy Magazine .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T13:50:57.710827+06:00",
+      "last_seen": "2027-01-01T13:50:57.710829+06:00"
+    },
+    "astronomy.com/the-sky-this-week/the-sky-this-week-from-january-1-to-8-2027": {
+      "title": "The Sky This Week from January 1 to 8: The Quadrantid meteor shower peaks",
+      "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-january-1-to-8-2027/",
+      "canonical": "astronomy.com/the-sky-this-week/the-sky-this-week-from-january-1-to-8-2027",
+      "published_dt": "2027-01-01T12:00:00+06:00",
+      "published_date": "2027-01-01T12:00:00+06:00",
+      "source": "Astronomy Magazine",
+      "region": "Science",
+      "excerpt": "Friday, January 1Mercury reaches superior conjunction at noon EST, rendering the planet invisible for now. Mars is growing larger in the eyepiece as it approaches its best early this year. The Red Planet currently rises around 9:30 P.M. local time in Leo and shines at magnitude –0.1; you’ll find it 14° east of brighter Jupiter. Continue reading \"The Sky This Week from January 1 to 8: The Quadrantid meteor shower peaks\" The post The Sky This Week from January 1 to 8: The Quadrantid meteor shower peaks appeared first on Astronomy Magazine .",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T13:50:57.711035+06:00",
+      "last_seen": "2027-01-01T13:50:57.711037+06:00"
+    },
+    "universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout": {
+      "title": "Voyager 1 Sends Science Data Again After 33-Day Blackout",
+      "url": "https://www.universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout",
+      "canonical": "universetoday.com/articles/voyager-1-sends-science-data-again-after-33-day-blackout",
+      "published_dt": "2027-01-01T08:09:22+06:00",
+      "published_date": "2027-01-01T08:09:22+06:00",
+      "source": "Universe Today",
+      "region": "Science",
+      "excerpt": "NASA’s Voyager 1 spacecraft has helped scientists and the space-faring public gain exciting new insights into Jupiter, Saturn, and its many moons before its trajectory took it on an exit path out of the solar system while its sister spacecraft, Voyager 2, continued onward to Uranus and Neptune. Even after traveling in space for almost 50 years, scientists continue using its data and images to conduct groundbreaking research. However, with age comes with operational decline, as Voyager 1 stopped transmitting science data on November 14.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T13:50:57.965678+06:00",
+      "last_seen": "2027-01-01T13:50:57.965682+06:00"
+    },
+    "universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record": {
+      "title": "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record",
+      "url": "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record",
+      "canonical": "universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record",
+      "published_dt": "2027-01-01T06:14:58+06:00",
+      "published_date": "2027-01-01T06:14:58+06:00",
+      "source": "Universe Today",
+      "region": "Science",
+      "excerpt": "Arriving on Mars in August 2012, NASA’s Curiosity rover has spent more than 14 years exploring the impact basin and dry lakebed, Gale Crater, while providing scientists with new and exciting insights into Mars’ ancient and watery past. This includes finding evidence that flowing rivers fed lakes billions of years ago, finding evidence that Mars experienced several wet-and-dry cycles, and even finding evidence of organic molecules and carbon-based building blocks of life.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T13:50:57.965830+06:00",
+      "last_seen": "2027-01-01T13:50:57.965832+06:00"
+    },
+    "universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development": {
+      "title": "NASA's MAGGIE Mission Enters Phase II Development",
+      "url": "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development",
+      "canonical": "universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development",
+      "published_dt": "2027-01-01T04:00:34+06:00",
+      "published_date": "2027-01-01T04:00:34+06:00",
+      "source": "Universe Today",
+      "region": "Science",
+      "excerpt": "The Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft, has entered 2026 NAIC Phase II development.",
+      "image": "",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-01T13:50:57.965970+06:00",
+      "last_seen": "2027-01-01T13:50:57.965972+06:00"
     }
   },
   "events": {
@@ -5396,56 +5237,6 @@
       "selected_at": "2026-12-02T20:24:52.090409+06:00",
       "status": "published",
       "message_id": 1292
-    },
-    "precisely_placed_signals_coax_stem_cells": {
-      "event_id": "precisely_placed_signals_coax_stem_cells",
-      "canonical_url": "phys.org/news/2026-12-precisely-coax-stem-cells-human.html",
-      "original_url": "https://phys.org/news/2026-12-precisely-coax-stem-cells-human.html",
-      "source": "Phys.org",
-      "region": "Science",
-      "topic": "Biology",
-      "institution": "Harvard University",
-      "event_cluster_id": "evt_8b4e207bb7",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Precise WNT and BMP Signals Drive Human Stem Cells to Form Trunk-like Structures",
-      "summary": "Harvard researchers used micro‑engineered beads to deliver WNT and BMP cues, coaxing pluripotent stem cells into organized trunk‑like embryonic structures in vitro.",
-      "highlights": [
-        "Morphogen‑coated beads placed in silicone‑coated microwells provided spatially precise WNT and BMP delivery",
-        "Epithelial cysts self‑organized into structures containing a neural tube and all major mesodermal layers",
-        "The system generated autonomous signaling centers that directed axial elongation without forming gut‑forming germ layers"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-12-02T06:40:05+06:00",
-      "selected_at": "2026-12-02T20:24:57.427467+06:00",
-      "status": "published",
-      "message_id": 1293
-    },
-    "human_airway_cells_antibodies_covid19": {
-      "event_id": "human_airway_cells_antibodies_covid19",
-      "canonical_url": "phys.org/news/2026-12-human-airway-cells-antibodies-covid.html",
-      "original_url": "https://phys.org/news/2026-12-human-airway-cells-antibodies-covid.html",
-      "source": "Phys.org",
-      "region": "Science",
-      "topic": "Biomedical Research",
-      "institution": "Hannover Medical School",
-      "event_cluster_id": "evt_25d9f8dc5e",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "AAV Vector Enables Human Airway Cells to Produce SARS‑CoV‑2 Antibodies",
-      "summary": "Researchers delivered AAV‑encoded antibody genes to human immune and airway cells, prompting them to generate neutralizing SARS‑CoV‑2 antibodies in vitro.",
-      "highlights": [
-        "AAV6.2FF vector delivered antibody‑encoding genes to dendritic cells and airway epithelial cultures",
-        "Produced antibodies neutralized SARS‑CoV‑2 in laboratory assays",
-        "Delivery efficiency was lower in differentiated airway cultures, highlighting a delivery challenge"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-12-02T07:40:05+06:00",
-      "selected_at": "2026-12-02T20:25:02.935412+06:00",
-      "status": "published",
-      "message_id": 1294
     },
     "id_8": {
       "event_id": "id_8",
@@ -10443,6 +10234,32 @@
       "selected_at": "2027-01-01T03:47:46.823071+06:00",
       "status": "published",
       "message_id": 1500
+    },
+    "mitraphylline_discovery": {
+      "event_id": "mitraphylline_discovery",
+      "canonical_url": "sciencedaily.com/releases/2026/12/261222011751.htm",
+      "original_url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+      "source": "ScienceDaily",
+      "region": "Science",
+      "topic": "Chemistry",
+      "institution": "University research team (reported via ScienceDaily)",
+      "event_cluster_id": "evt_0b700537b2",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "UBC Okanagan Decodes Plant Enzymes Behind Cancer‑Fighting Mitraphylline",
+      "summary": "Researchers identified two plant enzymes that assemble the spirooxindole alkaloid mitraphylline, paving the way for sustainable production of this rare anticancer compound.",
+      "highlights": [
+        "First enzyme establishes the three‑dimensional spiro arrangement; second enzyme completes the molecular transformation to form",
+        "The enzymes were discovered by Dr Thu‑Thuy Dang’s team and characterized by doctoral student Tuan‑Anh Nguyen at UBC Okanagan.",
+        "Mitraphylline is naturally scarce in tropical plants like Mitragyna (kratom) and Uncaria (cat’s claw), limiting drug development.",
+        "Publication in The Plant Cell (2025) provides a blueprint for green‑chemistry synthesis of spirooxindole alkaloids."
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-31T16:27:35+06:00",
+      "selected_at": "2027-01-01T13:52:05.826573+06:00",
+      "status": "published",
+      "message_id": 1501
     }
   },
   "event_clusters": {
@@ -57257,7 +57074,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-01T03:43:45.636633+06:00",
+      "last_seen": "2027-01-01T13:51:06.254049+06:00",
       "headline": "Experiment finds first evidence of solar neutrino absorption on argon"
     },
     "evt_2051b8c18d": {
@@ -57269,7 +57086,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-01T03:43:45.636652+06:00",
+      "last_seen": "2027-01-01T13:51:06.254068+06:00",
       "headline": "Giant galaxy at cosmic dawn is building stars in an unexpected ring"
     },
     "evt_51657e881f": {
@@ -57281,7 +57098,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-31T21:57:01.110609+06:00",
+      "last_seen": "2027-01-01T13:51:06.254072+06:00",
       "headline": "How deep can it go? New model follows 'bottomless' grooves in freezing materials"
     },
     "evt_6c0e996aa6": {
@@ -57305,7 +57122,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-01T03:43:45.636639+06:00",
+      "last_seen": "2027-01-01T13:51:06.254075+06:00",
       "headline": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound"
     },
     "evt_9d9104f3df": {
@@ -57319,10 +57136,33 @@
       "confidence": 0.6,
       "last_seen": "2027-01-01T03:43:45.636649+06:00",
       "headline": "The 'mono' virus — a key trigger for MS — may push immune cells into overdrive"
+    },
+    "evt_a60b30d8da": {
+      "event_id": "evt_a60b30d8da",
+      "topic": "Biology",
+      "region": "Science",
+      "sources": [
+        "Phys.org"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T13:51:06.254064+06:00",
+      "headline": "Turning plants into efficient biofactories"
+    },
+    "evt_b0affe0167": {
+      "event_id": "evt_b0affe0167",
+      "topic": "Chemistry",
+      "region": "Science",
+      "sources": [
+        "Phys.org"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T13:51:06.254071+06:00",
+      "headline": "Molecular map reveals how a West African plant hijacks the biology of sweet taste"
     }
   },
   "posted_event_ids": [
-    "evt_32604cdc4a",
     "evt_05815d8a9b",
     "evt_ddab3b3257",
     "evt_7427bb5396",
@@ -57821,10 +57661,10 @@
     "evt_7579a82b43",
     "evt_0f5f8d4dd7",
     "evt_27fbd420c8",
-    "evt_6c0e996aa6"
+    "evt_6c0e996aa6",
+    "evt_0b700537b2"
   ],
   "recent_titles": [
-    "alzheimer s mutations disrupt muscle nerves hinting at early peripheral warning signs",
     "phage protein sgl pp7 locks bacterial murj halting cell wall synthesis",
     "chlorine anion redox unveiled in solid state battery cathode li fecl",
     "basel team controls forbidden vibrations in single molecules using quantum logic spectroscopy",
@@ -58224,7 +58064,8 @@
     "gemini south captures nearby type ia supernova sn 2026ahvu in ngc 1433",
     "adhd children split into two opposite brain profiles study finds",
     "methanimine detected on titan prebiotic building block identified",
-    "webb uncovers shell merger inside star hours before supernova explosion"
+    "webb uncovers shell merger inside star hours before supernova explosion",
+    "ubc okanagan decodes plant enzymes behind cancer fighting mitraphylline"
   ],
   "category_coverage": {
     "Chemical Biology": "2026-11-12T04:49:14.482863+06:00",
@@ -58255,7 +58096,7 @@
     "Quantum Physics": "2026-12-08T05:48:14.341846+06:00",
     "Genetics and Genomics": "2026-12-17T20:15:30.342689+06:00",
     "Cell Biology": "2026-12-27T00:44:45.635701+06:00",
-    "Chemistry": "2026-12-24T02:40:28.034923+06:00",
+    "Chemistry": "2027-01-01T13:52:05.826590+06:00",
     "Atmospheric Science": "2026-12-21T22:39:27.589417+06:00",
     "Earth Science": "2026-12-30T04:46:45.080846+06:00",
     "Ecology": "2026-12-30T04:47:01.421143+06:00",
